@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 760 360" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The product is the root. On main, the product: identity and boundary; architecture and quality attributes; features and their relations. A release branch, release 4.2, carries a version. Bank branches derived from it, bank-a, bank-b and bank-c, hold only deltas: configuration within bounds, customisations and deviations. A bank change goes back to main when it has product value. Domain engineering on main; application engineering on the branches." font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect x="0" y="0" width="760" height="360" fill="#ffffff"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/></marker></defs>
+  <text x="380" y="28" font-size="16" font-weight="600" text-anchor="middle" fill="#1f2937">The product is the root</text>
+  <rect x="20" y="46" width="250" height="214" rx="12" fill="#1c3664"/>
+  <text x="36" y="70" font-size="13" font-weight="600" fill="#ffffff">main: the product</text>
+  <rect x="36" y="84" width="218" height="44" rx="8" fill="#eff6ff"/>
+  <text x="48" y="111" font-size="11.5" font-weight="600" fill="#1c3664">Identity and boundary</text>
+  <rect x="36" y="140" width="218" height="44" rx="8" fill="#eff6ff"/>
+  <text x="48" y="167" font-size="11.5" font-weight="600" fill="#1c3664">Architecture and quality attributes</text>
+  <rect x="36" y="196" width="218" height="44" rx="8" fill="#eff6ff"/>
+  <text x="48" y="223" font-size="11.5" font-weight="600" fill="#1c3664">Features and their relations</text>
+  <line x1="272" y1="150" x2="302" y2="150" stroke="#9ca3af" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="304" y="124" width="120" height="52" rx="8" fill="#e0e7ff"/>
+  <text x="364" y="146" font-size="12" font-weight="600" text-anchor="middle" fill="#1e3a8a">release/4.2</text>
+  <text x="364" y="163" font-size="10" text-anchor="middle" fill="#4b5563">a version</text>
+  <line x1="426" y1="150" x2="470" y2="76" stroke="#9ca3af" stroke-width="1.4" marker-end="url(#ah)"/>
+  <rect x="472" y="46" width="268" height="62" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="486" y="68" font-size="12" font-weight="600" fill="#92400e">bank-a: deltas only</text>
+  <text x="486" y="86" font-size="10" fill="#78350f">configuration within bounds,</text>
+  <text x="486" y="99" font-size="10" fill="#78350f">customisations, deviations</text>
+  <line x1="426" y1="150" x2="470" y2="150" stroke="#9ca3af" stroke-width="1.4" marker-end="url(#ah)"/>
+  <rect x="472" y="120" width="268" height="62" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="486" y="142" font-size="12" font-weight="600" fill="#92400e">bank-b: deltas only</text>
+  <text x="486" y="160" font-size="10" fill="#78350f">configuration within bounds,</text>
+  <text x="486" y="173" font-size="10" fill="#78350f">customisations, deviations</text>
+  <line x1="426" y1="150" x2="470" y2="224" stroke="#9ca3af" stroke-width="1.4" marker-end="url(#ah)"/>
+  <rect x="472" y="194" width="268" height="62" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="486" y="216" font-size="12" font-weight="600" fill="#92400e">bank-c: deltas only</text>
+  <text x="486" y="234" font-size="10" fill="#78350f">configuration within bounds,</text>
+  <text x="486" y="247" font-size="10" fill="#78350f">customisations, deviations</text>
+  <path d="M606,262 C606,300 145,300 145,264" fill="none" stroke="#15803d" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ah)"/>
+  <text x="380" y="318" font-size="10.5" font-weight="600" text-anchor="middle" fill="#15803d">A bank change goes back to main when it has product value</text>
+  <text x="380" y="344" font-size="11" text-anchor="middle" fill="#6b7280">Domain engineering on main; application engineering on the branches.</text>
+
+</svg>

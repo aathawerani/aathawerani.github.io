@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 760 314" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Following a change outwards, illustrative. Proposed change on main: FR-014, a timed-out debit stays pending. Rules that depend on it: FR-021, reversal advice. Branches carrying deltas: bank-a and bank-b, within bounds. Deviation to confirm again: bank-c, owned by its decision owner. Component: switch/timeout-handler. Tests to run first: INV-031, AT-112, AT-118. Before a release, every invariant still runs." font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect x="0" y="0" width="760" height="314" fill="#ffffff"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/></marker></defs>
+  <text x="380" y="28" font-size="16" font-weight="600" text-anchor="middle" fill="#1f2937">Following a change outwards</text>
+  <rect x="20" y="120" width="170" height="80" rx="8" fill="#fee2e2"/>
+  <text x="36" y="146" font-size="10.5" fill="#7f1d1d">Proposed change on main</text>
+  <text x="36" y="166" font-size="14" font-weight="600" fill="#b91c1c">FR-014</text>
+  <text x="36" y="186" font-size="9.5" fill="#7f1d1d">A timed-out debit stays pending</text>
+  <line x1="192" y1="160" x2="262" y2="67" stroke="#d1d5db" stroke-width="1.2" marker-end="url(#ah)"/>
+  <rect x="266" y="48" width="474" height="40" rx="8" fill="#eff6ff"/>
+  <text x="282" y="73" font-size="11.5" font-weight="600" fill="#1c3664">Rules that depend on it</text>
+  <text x="460" y="73" font-size="11" fill="#1f2937">FR-021, reversal advice</text>
+  <line x1="192" y1="160" x2="262" y2="113" stroke="#d1d5db" stroke-width="1.2" marker-end="url(#ah)"/>
+  <rect x="266" y="94" width="474" height="40" rx="8" fill="#eff6ff"/>
+  <text x="282" y="119" font-size="11.5" font-weight="600" fill="#1c3664">Branches carrying deltas</text>
+  <text x="460" y="119" font-size="11" fill="#1f2937">bank-a and bank-b, within bounds</text>
+  <line x1="192" y1="160" x2="262" y2="159" stroke="#d1d5db" stroke-width="1.2" marker-end="url(#ah)"/>
+  <rect x="266" y="140" width="474" height="40" rx="8" fill="#eff6ff"/>
+  <text x="282" y="165" font-size="11.5" font-weight="600" fill="#1c3664">Deviation to confirm again</text>
+  <text x="460" y="165" font-size="11" fill="#1f2937">bank-c, owned by its decision owner</text>
+  <line x1="192" y1="160" x2="262" y2="205" stroke="#d1d5db" stroke-width="1.2" marker-end="url(#ah)"/>
+  <rect x="266" y="186" width="474" height="40" rx="8" fill="#eff6ff"/>
+  <text x="282" y="211" font-size="11.5" font-weight="600" fill="#1c3664">Component</text>
+  <text x="460" y="211" font-size="11" fill="#1f2937">switch/timeout-handler</text>
+  <line x1="192" y1="160" x2="262" y2="251" stroke="#d1d5db" stroke-width="1.2" marker-end="url(#ah)"/>
+  <rect x="266" y="232" width="474" height="40" rx="8" fill="#eff6ff"/>
+  <text x="282" y="257" font-size="11.5" font-weight="600" fill="#1c3664">Tests to run first</text>
+  <text x="460" y="257" font-size="11" fill="#1f2937">INV-031, AT-112, AT-118</text>
+  <text x="380" y="298" font-size="11" text-anchor="middle" fill="#6b7280">Illustrative. Before a release, every invariant still runs.</text>
+
+</svg>

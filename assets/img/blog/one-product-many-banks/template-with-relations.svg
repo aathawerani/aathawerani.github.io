@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 760 374" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A specification template with relations. On the left, the starting templates. Spec Kit: user stories with priorities, FR-001 System MUST, success criteria, NEEDS CLARIFICATION. Kiro: GIVEN/WHEN/THEN acceptance criteria. OpenSpec: requirements with scenarios; ADDED, MODIFIED and REMOVED deltas. On the right, relations kept beside each requirement. From OSLC RM: validatedBy, implementedBy, elaboratedBy, affectedBy. From ADRs: status, supersedes. Precedence, which rule wins: origin, decisionOwner, authority, scope, conflictsWith with its resolution, variesBy with its bounds, dependsOn. Priority, what gets built first: weight and drift, from the six questions; value: its kind, worth to whom, cost of delay, evidence for the problem and the solution; conditions; a review with an owner. ReqIF&#x27;s idea: requirements and the relations between them are both part of the data." font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect x="0" y="0" width="760" height="374" fill="#ffffff"/>
+  <text x="380" y="28" font-size="16" font-weight="600" text-anchor="middle" fill="#1f2937">A specification template with relations</text>
+  <rect x="20" y="46" width="280" height="288" rx="8" fill="#f3f4f6"/>
+  <text x="36" y="72" font-size="12.5" font-weight="600" fill="#374151">Starting templates</text>
+  <text x="36" y="100" font-size="11.5" font-weight="600" fill="#1f2937">Spec Kit</text>
+  <text x="108" y="100" font-size="10.5" fill="#4b5563">User stories with priorities;</text>
+  <text x="108" y="115" font-size="10.5" fill="#4b5563">FR-001 System MUST; success</text>
+  <text x="108" y="130" font-size="10.5" fill="#4b5563">criteria; NEEDS CLARIFICATION</text>
+  <text x="36" y="167" font-size="11.5" font-weight="600" fill="#1f2937">Kiro</text>
+  <text x="108" y="167" font-size="10.5" fill="#4b5563">GIVEN/WHEN/THEN</text>
+  <text x="108" y="182" font-size="10.5" fill="#4b5563">acceptance criteria</text>
+  <text x="36" y="219" font-size="11.5" font-weight="600" fill="#1f2937">OpenSpec</text>
+  <text x="108" y="219" font-size="10.5" fill="#4b5563">Requirements with scenarios;</text>
+  <text x="108" y="234" font-size="10.5" fill="#4b5563">ADDED, MODIFIED and</text>
+  <text x="108" y="249" font-size="10.5" fill="#4b5563">REMOVED deltas</text>
+  <line x1="304" y1="205" x2="326" y2="205" stroke="#9ca3af" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <rect x="330" y="46" width="410" height="288" rx="8" fill="#eff6ff"/>
+  <text x="346" y="72" font-size="12.5" font-weight="600" fill="#1c3664">Relations beside each requirement</text>
+  <text x="346" y="98" font-size="11.5" font-weight="600" fill="#15803d">From OSLC RM</text>
+  <text x="510" y="98" font-size="10.5" fill="#1f2937">validatedBy, implementedBy,</text>
+  <text x="510" y="113" font-size="10.5" fill="#1f2937">elaboratedBy, affectedBy</text>
+  <text x="346" y="142" font-size="11.5" font-weight="600" fill="#15803d">From ADRs</text>
+  <text x="510" y="142" font-size="10.5" fill="#1f2937">status, supersedes</text>
+  <text x="346" y="176" font-size="11.5" font-weight="600" fill="#1c3664">Precedence:</text>
+  <text x="346" y="191" font-size="10" fill="#1c3664">which rule wins</text>
+  <text x="510" y="176" font-size="10.5" fill="#1f2937">origin, decisionOwner, authority,</text>
+  <text x="510" y="191" font-size="10.5" fill="#1f2937">scope, conflictsWith with its</text>
+  <text x="510" y="206" font-size="10.5" fill="#1f2937">resolution, variesBy with its</text>
+  <text x="510" y="221" font-size="10.5" fill="#1f2937">bounds, dependsOn</text>
+  <text x="346" y="250" font-size="11.5" font-weight="600" fill="#b45309">Priority:</text>
+  <text x="346" y="265" font-size="10" fill="#b45309">what gets built first</text>
+  <text x="510" y="250" font-size="10.5" fill="#1f2937">weight and drift, from the six questions;</text>
+  <text x="510" y="265" font-size="10.5" fill="#1f2937">value: its kind, worth to whom,</text>
+  <text x="510" y="280" font-size="10.5" fill="#1f2937">cost of delay, evidence for the</text>
+  <text x="510" y="295" font-size="10.5" fill="#1f2937">problem and the solution;</text>
+  <text x="510" y="310" font-size="10.5" fill="#1f2937">conditions; a review with an owner</text>
+  <text x="380" y="358" font-size="11" text-anchor="middle" fill="#6b7280">ReqIF&#x27;s idea: requirements and the relations between them are both part of the data.</text>
+
+</svg>

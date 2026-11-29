@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 760 344" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Priority is not precedence. Priority decides what gets built first. Precedence decides which rule wins when two rules meet in the same transaction. From the top: regulation and scheme rules that apply to this deployment; product invariants and architecture; product defaults; bank deltas, within declared bounds. A higher authority wins, lex superior. Within what may vary, the specific beats the general, lex specialis. A later rule beats an earlier one only through an explicit supersedes link, lex posterior, applied last as product policy. Without recorded precedence, an agent workflow can drift towards lex posterior: the latest instruction wins. Precedence follows authority, scope and recorded supersession; unresolved conflicts go to the decision owner." font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect x="0" y="0" width="760" height="344" fill="#ffffff"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/></marker></defs>
+  <text x="380" y="28" font-size="16" font-weight="600" text-anchor="middle" fill="#1f2937">Priority is not precedence</text>
+  <rect x="20" y="48" width="196" height="92" rx="8" fill="#f3f4f6"/>
+  <text x="36" y="72" font-size="13" font-weight="600" fill="#374151">Priority</text>
+  <text x="36" y="94" font-size="10.5" fill="#4b5563">decides what gets</text>
+  <text x="36" y="109" font-size="10.5" fill="#4b5563">built first</text>
+  <rect x="20" y="150" width="196" height="104" rx="8" fill="#eff6ff"/>
+  <text x="36" y="174" font-size="13" font-weight="600" fill="#1c3664">Precedence</text>
+  <text x="36" y="196" font-size="10.5" fill="#1e3a8a">decides which rule wins</text>
+  <text x="36" y="211" font-size="10.5" fill="#1e3a8a">when two rules meet in</text>
+  <text x="36" y="226" font-size="10.5" fill="#1e3a8a">the same transaction</text>
+  <rect x="228" y="48" width="262" height="40" rx="8" fill="#1c3664"/>
+  <text x="242" y="65" font-size="11" font-weight="600" fill="#ffffff">Regulation and scheme rules</text>
+  <text x="242" y="79" font-size="11" font-weight="600" fill="#ffffff">that apply to this deployment</text>
+  <rect x="228" y="96" width="262" height="40" rx="8" fill="#1e3a8a"/>
+  <text x="242" y="121" font-size="11.5" font-weight="600" fill="#ffffff">Product invariants and architecture</text>
+  <rect x="228" y="144" width="262" height="40" rx="8" fill="#3b5998"/>
+  <text x="242" y="169" font-size="11.5" font-weight="600" fill="#ffffff">Product defaults</text>
+  <rect x="228" y="192" width="262" height="40" rx="8" fill="#64748b"/>
+  <text x="242" y="217" font-size="11.5" font-weight="600" fill="#ffffff">Bank deltas, within declared bounds</text>
+  <line x1="500" y1="52" x2="500" y2="226" stroke="#9ca3af" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="514" y="64" font-size="11.5" font-weight="600" fill="#1c3664">Higher authority wins</text>
+  <text x="514" y="80" font-size="10.5" fill="#6b7280">lex superior</text>
+  <text x="514" y="126" font-size="11.5" font-weight="600" fill="#1c3664">Within what may vary,</text>
+  <text x="514" y="142" font-size="11.5" font-weight="600" fill="#1c3664">the specific beats the general</text>
+  <text x="514" y="158" font-size="10.5" fill="#6b7280">lex specialis</text>
+  <text x="514" y="198" font-size="11.5" font-weight="600" fill="#1c3664">Later beats earlier only through</text>
+  <text x="514" y="214" font-size="11.5" font-weight="600" fill="#1c3664">an explicit supersedes link</text>
+  <text x="514" y="230" font-size="10" fill="#6b7280">lex posterior, applied last as product policy</text>
+  <rect x="20" y="266" width="720" height="40" rx="8" fill="#fef2f2"/>
+  <text x="380" y="291" font-size="11" font-weight="600" text-anchor="middle" fill="#b91c1c">Without recorded precedence, an agent workflow can drift towards lex posterior: the latest instruction wins.</text>
+  <text x="380" y="328" font-size="11" text-anchor="middle" fill="#6b7280">Precedence follows authority, scope and recorded supersession; unresolved conflicts go to the decision owner.</text>
+
+</svg>

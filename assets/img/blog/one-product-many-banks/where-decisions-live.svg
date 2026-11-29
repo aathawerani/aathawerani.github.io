@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 760 288" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Where each decision lives. A decision log is temporary, used while decisions are still being found. Once settled, each decision has one home. Specification: business rules, with source, scope and precedence, and the conditions for their value. ADR: architectural choices, alternatives rejected, and superseded links. Tests: rules that must not change, and characterization of behaviour nobody specified. Configuration: bank-specific values within declared bounds. Traceability joins them: where each rule came from, why, and what replaced it." font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect x="0" y="0" width="760" height="288" fill="#ffffff"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/></marker></defs>
+  <text x="380" y="28" font-size="16" font-weight="600" text-anchor="middle" fill="#1f2937">Where each decision lives</text>
+  <rect x="230" y="44" width="300" height="40" rx="8" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.2"/>
+  <text x="380" y="62" font-size="12" font-weight="600" text-anchor="middle" fill="#374151">Decision log</text>
+  <text x="380" y="77" font-size="10" text-anchor="middle" fill="#6b7280">temporary, while decisions are being found</text>
+  <line x1="380" y1="86" x2="107" y2="110" stroke="#d1d5db" stroke-width="1.2" marker-end="url(#ah)"/>
+  <rect x="20" y="112" width="174" height="112" rx="8" fill="#eff6ff"/>
+  <text x="34" y="136" font-size="13" font-weight="600" fill="#1c3664">Specification</text>
+  <text x="34" y="158" font-size="10.5" fill="#1f2937">Business rules, with source,</text>
+  <text x="34" y="173" font-size="10.5" fill="#1f2937">scope and precedence;</text>
+  <text x="34" y="188" font-size="10.5" fill="#1f2937">conditions for their value</text>
+  <line x1="380" y1="86" x2="289" y2="110" stroke="#d1d5db" stroke-width="1.2" marker-end="url(#ah)"/>
+  <rect x="202" y="112" width="174" height="112" rx="8" fill="#eff6ff"/>
+  <text x="216" y="136" font-size="13" font-weight="600" fill="#1c3664">ADR</text>
+  <text x="216" y="158" font-size="10.5" fill="#1f2937">Architectural choices;</text>
+  <text x="216" y="173" font-size="10.5" fill="#1f2937">alternatives rejected;</text>
+  <text x="216" y="188" font-size="10.5" fill="#1f2937">superseded links</text>
+  <line x1="380" y1="86" x2="471" y2="110" stroke="#d1d5db" stroke-width="1.2" marker-end="url(#ah)"/>
+  <rect x="384" y="112" width="174" height="112" rx="8" fill="#eff6ff"/>
+  <text x="398" y="136" font-size="13" font-weight="600" fill="#1c3664">Tests</text>
+  <text x="398" y="158" font-size="10.5" fill="#1f2937">Rules that must not change;</text>
+  <text x="398" y="173" font-size="10.5" fill="#1f2937">characterization of</text>
+  <text x="398" y="188" font-size="10.5" fill="#1f2937">behaviour nobody specified</text>
+  <line x1="380" y1="86" x2="653" y2="110" stroke="#d1d5db" stroke-width="1.2" marker-end="url(#ah)"/>
+  <rect x="566" y="112" width="174" height="112" rx="8" fill="#eff6ff"/>
+  <text x="580" y="136" font-size="13" font-weight="600" fill="#1c3664">Configuration</text>
+  <text x="580" y="158" font-size="10.5" fill="#1f2937">Bank-specific values</text>
+  <text x="580" y="173" font-size="10.5" fill="#1f2937">within declared bounds</text>
+  <rect x="20" y="236" width="720" height="36" rx="8" fill="#1c3664"/>
+  <text x="380" y="259" font-size="12" font-weight="600" text-anchor="middle" fill="#ffffff">Traceability joins them: where each rule came from, why, and what replaced it</text>
+
+</svg>

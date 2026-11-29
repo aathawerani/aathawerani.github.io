@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 760 320" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Variation at the edge, invariants in the core. The edge, which banks configure within declared bounds: limits and fee schedules; which channels are enabled; notification templates; timeouts within a permitted range; report formats. The core, which nobody changes through bank configuration or agent instructions: one transaction state model; a retried request never moves money twice; balances change only through authorised, balanced postings; applicable regulatory and scheme rules are enforced by source, scope and date. The rules themselves are versioned and scoped by jurisdiction, scheme and effective date. Illustrative, from payments." font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect x="0" y="0" width="760" height="320" fill="#ffffff"/>
+  <text x="380" y="28" font-size="16" font-weight="600" text-anchor="middle" fill="#1f2937">Variation at the edge, invariants in the core</text>
+  <rect x="20" y="46" width="720" height="236" rx="12" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="40" y="72" font-size="13.5" font-weight="600" fill="#92400e">Edge</text>
+  <text x="80" y="72" font-size="11" fill="#78350f">banks configure, within declared bounds</text>
+  <text x="40" y="104" font-size="11" fill="#78350f">Limits and fee schedules</text>
+  <text x="40" y="128" font-size="11" fill="#78350f">Which channels are enabled</text>
+  <text x="40" y="152" font-size="11" fill="#78350f">Notification templates</text>
+  <text x="40" y="176" font-size="11" fill="#78350f">Timeouts within a permitted range</text>
+  <text x="40" y="200" font-size="11" fill="#78350f">Report formats</text>
+  <rect x="282" y="86" width="440" height="180" rx="10" fill="#1c3664"/>
+  <text x="300" y="112" font-size="13.5" font-weight="600" fill="#ffffff">Core</text>
+  <text x="342" y="112" font-size="10.5" fill="#dbeafe">nobody changes through bank configuration</text>
+  <text x="342" y="127" font-size="10.5" fill="#dbeafe">or agent instructions</text>
+  <text x="300" y="156" font-size="11" fill="#ffffff">One transaction state model</text>
+  <text x="300" y="177" font-size="11" fill="#ffffff">A retried request never moves money twice</text>
+  <text x="300" y="198" font-size="11" fill="#ffffff">Balances change only through authorised, balanced postings</text>
+  <text x="300" y="219" font-size="11" fill="#ffffff">Applicable regulatory and scheme rules are enforced</text>
+  <text x="312" y="240" font-size="11" fill="#ffffff">by source, scope and date</text>
+  <text x="380" y="304" font-size="10.5" text-anchor="middle" fill="#6b7280">The rules themselves are versioned and scoped by jurisdiction, scheme and effective date. Illustrative, from payments.</text>
+
+</svg>
