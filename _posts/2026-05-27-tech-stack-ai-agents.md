@@ -2,7 +2,7 @@
 layout: post
 title: "Tech Stack Selection in the Age of AI Agents"
 excerpt: "AI-assisted development changes stack selection in a fundamental way: the stack is no longer just a decision about runtime characteristics or team familiarity. It is also a decision about how much leverage AI tooling can provide. The architectural disciplines established at prototype stage determine whether future migration becomes incremental or catastrophic."
-
+summary: "With AI agents writing the code, the stack you choose also decides how much help the tooling can give you."
 author: ali
 date: '2026-05-27 00:00:00'
 category: ['systems', 'scale']
@@ -270,6 +270,4 @@ The right stack at the wrong stage is a wrong choice. The wrong stack, built wit
 That is what separates products that compound from products that get stuck.
 
 ---
-
-*Ali Ahmed Thawerani writes about the systems, culture, and scale decisions that shape how technology organisations develop. TECTONICS publishes at [aathawerani.github.io](https://aathawerani.github.io).*
 

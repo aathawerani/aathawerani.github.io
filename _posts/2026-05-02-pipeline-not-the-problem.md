@@ -1,6 +1,7 @@
 ---
 layout: post
-title: "The Pipeline Is Not the Problem"
+title: "The Pipeline Is Not the Problem: Why SDLC Policies Become Compliance Theater"
+summary: "SDLC policies rarely fail by design. They fail in the gap between what the pipeline enforces and what the culture rewards."
 subtitle: "How SDLC policies succeed or fail — and why most of them become compliance theater within 18 months"
 excerpt: "Most SDLC policies don’t fail because they are poorly designed. They fail because they assume the system will sustain itself. Pipelines stay green, audits pass, and metrics look healthy — while the underlying system quietly degrades. The problem isn’t the pipeline. It’s the gap between what the process enforces and what the culture rewards."
 date: 2026-05-02
@@ -257,5 +258,3 @@ The question is always: what kind of organization is the pipeline designed to se
 *This is part of TECTONICS — a series on how technology organizations actually move. Systems, culture, and scale.*
 
 ---
-
-*Previous: [The Cognitive Load Ceiling: What AI Is Doing to Software Architecture](https://aathawerani.github.io/systems/scale/2026/03/23/cognitive-load-ceiling/)*

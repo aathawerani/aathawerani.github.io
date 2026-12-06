@@ -2,7 +2,7 @@
 layout: post
 title: "Why Architecture Is Shifting From Diagrams to Guardrails"
 excerpt: "AI has made rewrites cheaper without making them better. Without requirements written as specifications, tests evolved from production evidence, and architecture encoded as executable constraints, an AI-assisted rewrite is just a faster way to restart the same problems. This post addresses what a well-governed AI-assisted rewrite actually looks like — and whether the feedback loop that sustains it can be made reliable over time."
-
+summary: "AI made rewrites cheaper, not better. Three preconditions: requirements as specifications, tests as contracts, architecture as code."
 author: ali
 date: '2026-05-09 00:00:00'
 category: ['systems','architecture','scale']
@@ -356,7 +356,7 @@ The question is not whether to build guardrails. It is whether the people buildi
 
 ## Sources & Further Reading
 
-[1] <a name="ref-1"></a>[**Aathawerani, A. (2026)** — *The Cognitive Load Ceiling: What AI Is Doing to Software Architecture — and Why the Rewrite Is No Longer the Last Resort*](https://aathawerani.github.io/systems/scale/2026/03/23/cognitive-load-ceiling/)
+[1] <a name="ref-1"></a>[**Aathawerani, A. (2026)** — *The Cognitive Load Ceiling: What AI Is Doing to Software Architecture — and Why the Rewrite Is No Longer the Last Resort*](/systems/scale/2026/03/23/cognitive-load-ceiling/)
 The preceding post in this series, establishing the cognitive load ceiling framework and its disruption by AI-assisted development.
 
 [2] <a name="ref-2"></a>[**Spolsky, J. (2000)** — *Things You Should Never Do, Part I*](https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/)

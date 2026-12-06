@@ -2,7 +2,7 @@
 layout: post
 title: "The Context Moves. The Decisions Stay."
 excerpt: "In Who Can Say Yes I described startups, software houses, greenfield and brownfield work, projects and products, novel ideas and crowded markets as lenses that combine in any piece of work. A company does not stay in one combination. Read through public accounts, the early journeys of Uber, Careem, AWS, Stripe, inDrive and Bykea show the context moving as each company grew, and the people who could confirm its decisions moving with it. The early decisions that shaped these companies were made under particular conditions, with particular people able to confirm them. Some held for decades. Others met a later validator who said no. And when a rival's different decision worked, what the established players chose not to change shows just as clearly which of their decisions were load-bearing."
-summary: "A company's context changes faster than the decisions it made at the start."
+summary: "How early technical decisions at Uber, Careem, AWS, Stripe, inDrive and Bykea outlasted the context they were made in."
 author: ali
 date: '2026-11-14 00:00:00'
 category: ['systems','culture','scale']

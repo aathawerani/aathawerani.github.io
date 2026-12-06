@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "The Inevitable Cycles: Why Software Houses Keep Returning to Square One"
+summary: "Why software houses keep cycling between cloud and on-prem, projects and products, and light and heavy process as they scale."
 date: 2026-01-12
 categories:
   - systems

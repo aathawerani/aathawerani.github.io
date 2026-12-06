@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "A Requirement Rather Than a Reality"
+title: "A Requirement Rather Than a Reality: Vibe Coding and Engineering Discipline"
 excerpt: "Software engineering was named in 1968 as an aspiration, not a description: a discipline the field decided it needed because too much was falling through the cracks. Vibe coding is interesting not because it uses AI, but because it can separate producing code from the human responsibility to understand it, a responsibility that review, testing, traceability and change control all depend on. How much discipline a system needs depends on how long it lives and what it touches. Fintech products sit at the far end of both, and there the discipline is written into the standards. Vibe coding still has a place, at the start, as a way of seeing requirements, but the prototype is not a signed baseline: what is worth freezing is the load-bearing decisions, not every screen. Spec-driven development can hold those decisions, but only if the spec keeps being maintained; a tool is not the discipline itself."
 summary: "Generating code quickly is not the same as engineering it. In fintech, the difference is written into the rules."
 author: ali
@@ -66,7 +66,7 @@ Even here, though, I have learned to be careful:
 
 - **Few projects are as one-time as they look.** Warranty periods, change requests and maintenance contracts mean that a system built as a project for a bank can still be running a decade later.
 - **In a project, the cost does not disappear; it moves.** The team that delivered moves on, and whoever maintains the system next, often the client's own team, inherits code that nobody ever read.
-- **It may close the road from project to product.** In [*The Inevitable Cycles*](https://aathawerani.github.io/systems/culture/scale/2026/01/12/software-house-evolution/) I described how software houses usually become product companies: similar projects repeat, teams notice common components, and reuse gradually becomes a product [[7]](#ref-7). That depends on someone understanding the projects well enough to see what they share. If nobody read the code, there is nothing to harvest.
+- **It may close the road from project to product.** In [*The Inevitable Cycles*](/systems/culture/scale/2026/01/12/software-house-evolution/) I described how software houses usually become product companies: similar projects repeat, teams notice common components, and reuse gradually becomes a product [[7]](#ref-7). That depends on someone understanding the projects well enough to see what they share. If nobody read the code, there is nothing to harvest.
 
 What the system touches is the second dimension, and it is where my own field sits at the extreme.
 
@@ -74,7 +74,7 @@ What the system touches is the second dimension, and it is where my own field si
 
 ## In fintech, the discipline is written down
 
-In payments, "nothing falls through the cracks" is not a figure of speech. A crack is a debit with no matching credit, a reversal applied twice, a transaction the ledger says failed while the bank says it succeeded. In [*The Hollow Sprint*](https://aathawerani.github.io/systems/culture/scale/2026/10/09/the-hollow-sprint/) I used the example of a wallet that assumes a switch timeout means the debit failed: once that assumption has shaped the ledger, the reconciliation job, the customer notification and the settlement file, correcting it is no longer a small change [[8]](#ref-8). Those are exactly the cases the engineering nets exist to catch, and exactly the cases that only appear when someone thinks carefully about what can go wrong.
+In payments, "nothing falls through the cracks" is not a figure of speech. A crack is a debit with no matching credit, a reversal applied twice, a transaction the ledger says failed while the bank says it succeeded. In [*The Hollow Sprint*](/systems/culture/scale/2026/10/09/the-hollow-sprint/) I used the example of a wallet that assumes a switch timeout means the debit failed: once that assumption has shaped the ledger, the reconciliation job, the customer notification and the settlement file, correcting it is no longer a small change [[8]](#ref-8). Those are exactly the cases the engineering nets exist to catch, and exactly the cases that only appear when someone thinks carefully about what can go wrong.
 
 In this domain the discipline is also not left to taste. Take the card industry's security standard. PCI DSS version 4.0.1 requires that bespoke and custom software is reviewed before it is released to production, to find and correct coding vulnerabilities (Requirement 6.2.3). Where those reviews are manual, code changes must be "reviewed by individuals other than the originating code author" and approved by management before release (Requirement 6.2.3.1) [[9]](#ref-9).
 
@@ -88,11 +88,11 @@ My concern is the one underneath. When most of an implementation is generated, w
 
 None of this makes vibe coding useless. I think it has a proper place, and it is at the very beginning.
 
-Customers are often much better at reacting to something they can see than at describing what they want. Requirements engineering has known this for a long time: Karl Wiegers and Joy Beatty distinguish *throwaway* prototypes, built to learn and then discarded, from *evolutionary* prototypes that grow into the product [[10]](#ref-10). Fred Brooks put the older version more bluntly: "plan to throw one away; you will, anyhow" [[11]](#ref-11). What vibe coding changes is the cost. A throwaway prototype that once took weeks can now be produced in an afternoon, with the customer in the room. In [*The Hollow Sprint*](https://aathawerani.github.io/systems/culture/scale/2026/10/09/the-hollow-sprint/) I suggested exactly this for uncertain decisions: build the visible part with the customer, keep the confirmed decisions, and throw the prototype away [[8]](#ref-8).
+Customers are often much better at reacting to something they can see than at describing what they want. Requirements engineering has known this for a long time: Karl Wiegers and Joy Beatty distinguish *throwaway* prototypes, built to learn and then discarded, from *evolutionary* prototypes that grow into the product [[10]](#ref-10). Fred Brooks put the older version more bluntly: "plan to throw one away; you will, anyhow" [[11]](#ref-11). What vibe coding changes is the cost. A throwaway prototype that once took weeks can now be produced in an afternoon, with the customer in the room. In [*The Hollow Sprint*](/systems/culture/scale/2026/10/09/the-hollow-sprint/) I suggested exactly this for uncertain decisions: build the visible part with the customer, keep the confirmed decisions, and throw the prototype away [[8]](#ref-8).
 
 The important words there are *throw the prototype away*. What should survive a vibe-coded prototype is not its code but the decisions it helped people make, written down where they can be checked.
 
-This is also where my earlier post on [technology stack selection](https://aathawerani.github.io/systems/scale/2026/05/27/tech-stack-ai-agents/) comes back in, with a caveat against myself [[12]](#ref-12). In that post I argued that starting in a stack where AI tools are strongest is sensible, and that a product can later move parts of itself to the stack its domain demands, as fintech cores often drift towards ecosystems with stronger compliance tooling. But I also wrote that "the prototype built with speed but no structural discipline tends to become the thing that blocks future progress — not because it failed, but because it succeeded." Those later migrations only stay small because the prototype had clean seams from the first day: domain modules, one interface file per external service, an architecture file the agent reads.
+This is also where my earlier post on [technology stack selection](/systems/scale/2026/05/27/tech-stack-ai-agents/) comes back in, with a caveat against myself [[12]](#ref-12). In that post I argued that starting in a stack where AI tools are strongest is sensible, and that a product can later move parts of itself to the stack its domain demands, as fintech cores often drift towards ecosystems with stronger compliance tooling. But I also wrote that "the prototype built with speed but no structural discipline tends to become the thing that blocks future progress — not because it failed, but because it succeeded." Those later migrations only stay small because the prototype had clean seams from the first day: domain modules, one interface file per external service, an architecture file the agent reads.
 
 A vibe-coded prototype has none of those seams. That is fine if it really is thrown away. The danger is the prototype that impresses the customer and quietly becomes version one. Then nobody ever chose the stack deliberately, and there is no clean seam to migrate along.
 
@@ -210,9 +210,9 @@ I may well be wrong about parts of this. If you have seen vibe-coded systems hol
 
 <a id="ref-6"></a>[6] Martin Fowler, "Vibe Coding," martinfowler.com bliki. [martinfowler.com](https://martinfowler.com/bliki/VibeCoding.html)
 
-<a id="ref-7"></a>[7] Ali Ahmed Thawerani, "The Inevitable Cycles: Why Software Houses Keep Returning to Square One," TECTONICS (January 2026). [aathawerani.github.io](https://aathawerani.github.io/systems/culture/scale/2026/01/12/software-house-evolution/)
+<a id="ref-7"></a>[7] Ali Ahmed Thawerani, "The Inevitable Cycles: Why Software Houses Keep Returning to Square One," TECTONICS (January 2026). [aathawerani.github.io](/systems/culture/scale/2026/01/12/software-house-evolution/)
 
-<a id="ref-8"></a>[8] Ali Ahmed Thawerani, "The Hollow Sprint," TECTONICS (October 2026). [aathawerani.github.io](https://aathawerani.github.io/systems/culture/scale/2026/10/09/the-hollow-sprint/)
+<a id="ref-8"></a>[8] Ali Ahmed Thawerani, "The Hollow Sprint," TECTONICS (October 2026). [aathawerani.github.io](/systems/culture/scale/2026/10/09/the-hollow-sprint/)
 
 <a id="ref-9"></a>[9] PCI Security Standards Council, *Payment Card Industry Data Security Standard: Requirements and Testing Procedures*, version 4.0.1 (June 2024), Requirements 6.2.3 and 6.2.3.1. [PCI SSC Document Library](https://www.pcisecuritystandards.org/document_library/)
 
@@ -220,7 +220,7 @@ I may well be wrong about parts of this. If you have seen vibe-coded systems hol
 
 <a id="ref-11"></a>[11] Frederick P. Brooks Jr., *The Mythical Man-Month: Essays on Software Engineering* (Addison-Wesley, 1975), chapter 11, "Plan to Throw One Away."
 
-<a id="ref-12"></a>[12] Ali Ahmed Thawerani, "Tech Stack Selection in the Age of AI Agents," TECTONICS (May 2026). [aathawerani.github.io](https://aathawerani.github.io/systems/scale/2026/05/27/tech-stack-ai-agents/)
+<a id="ref-12"></a>[12] Ali Ahmed Thawerani, "Tech Stack Selection in the Age of AI Agents," TECTONICS (May 2026). [aathawerani.github.io](/systems/scale/2026/05/27/tech-stack-ai-agents/)
 
 <a id="ref-13"></a>[13] Birgitta Böckeler, "Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl," martinfowler.com (15 October 2025). [martinfowler.com](https://www.martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)
 

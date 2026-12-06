@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "A Practical Git Branching Strategy for Multi-Version Product Organizations"
+summary: "A product-first Git branching strategy for teams that ship several customer versions of the same product."
 date: 2026-01-02
 categories:
   - systems

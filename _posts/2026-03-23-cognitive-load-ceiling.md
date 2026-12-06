@@ -1,6 +1,7 @@
 ---
 layout: post
-title: "The Cognitive Load Ceiling: What AI Is Doing to Software Architecture — and Why the Rewrite Is No Longer the Last Resort"
+title: "The Cognitive Load Ceiling: What AI Is Doing to Software Architecture"
+summary: "Microservices, Clean Architecture and DDD all manage one limit: how much a team can hold in its head. AI has moved that limit."
 excerpt: "Architectural disciplines like microservices, Clean Architecture, and DDD were all, underneath, attempts to manage one constraint: the cognitive load ceiling of the teams building the system. AI — a lethal weapon, brilliant, fast, and operating without regard for the rules that exist to protect everyone — has disrupted that constraint in three simultaneous ways. Engineering leaders who understand only the productivity gains are about to be surprised by what comes next."
 author: ali
 date: '2026-03-23'

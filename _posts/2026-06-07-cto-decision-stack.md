@@ -1,10 +1,8 @@
 ---
 layout: post
-title: "The CTO Decision Stack"
+title: "The CTO Decision Stack: Seven Layers of Technical Decision-Making"
 excerpt: "Most technical leadership failures are not failures of the wrong decision. They are failures of the wrong layer — the right question answered at the wrong altitude, by the wrong people, against the wrong criteria. The CTO Decision Stack maps seven distinct layers of decision-making, from corporate strategy to developer productivity, and shows why conflating them is how organizations accumulate consequences they cannot trace back to a cause."
-description: "Most technical leadership failures are not failures of the wrong decision. They are failures of the wrong layer — the right question answered at the wrong altitude, by the wrong people, against the wrong criteria."
-summary: "Most technical leadership failures are not failures of the wrong decision. They are failures of the wrong layer — the right question answered at the wrong altitude, by the wrong people, against the wrong criteria. The CTO Decision Stack maps seven distinct layers of decision-making, from corporate strategy to developer productivity, and shows why conflating them is how organizations accumulate consequences they cannot trace back to a cause."
-description: "Most technical leadership failures are not failures of the wrong decision. They are failures of the wrong layer — the right question answered at the wrong altitude, by the wrong people, against the wrong criteria."
+summary: "Most technical leadership failures come from answering the right question at the wrong layer. A map of seven decision layers."
 
 author: ali
 date: '2026-06-07 00:00:00'
@@ -272,5 +270,3 @@ Decisions made at the wrong layer eventually create consequences that appear som
 The CTO Decision Stack exists to make those layers visible before the consequences arrive.
 
 ---
-
-*Ali Ahmed Thawerani writes about the systems, culture, and scale decisions that shape how technology organisations develop. TECTONICS publishes at [aathawerani.github.io](https://aathawerani.github.io).*

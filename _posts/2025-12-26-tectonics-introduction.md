@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "TECTONICS: Systems, Culture & Scale"
+summary: "What this blog is for: a record of how technology organizations actually move, across systems, culture and scale."
 date: 2025-12-26
 categories: [systems, culture, scale]
 author: ali

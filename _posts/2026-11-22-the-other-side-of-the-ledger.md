@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "The Other Side of the Ledger"
+title: "The Other Side of the Ledger: What a Technical Decision Is Worth"
 excerpt: "The first four posts in this series priced a decision by what it costs to be wrong: how far its reversal cascades, who could confirm it, and whether that confirmation still holds. None of them asked what a decision is worth if it is right. Agile planning has the same imbalance, with careful estimates of effort and very little measurement of value, and AI makes the imbalance matter more as producing software gets cheaper. This post looks at the other side: what value is, when it can arrive, and how it combines with weight. What is built on a decision is often both its value and its reversal cost, but not always, and where both are high the case for building early and the case for deciding carefully collide. The useful question is not only what a decision would cost to undo, but whether it deserves to become load-bearing at all."
 summary: "A decision has two prices: what it costs to undo, and what it is worth if it is right."
 author: ali

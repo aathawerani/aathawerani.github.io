@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "The Hollow Sprint"
+title: "The Hollow Sprint: What AI Does to Agile Planning"
 excerpt: "Agile was an answer to uncertainty at a time when building software was expensive: plan little, build small, learn from what the customer sees. AI has made build capacity and decision capacity diverge. A team that keeps its old rhythm ends up running hollow sprints: on schedule, every ceremony intact, with more and more unconfirmed decisions inside them. Cheaper building could justify more upfront planning or even more iteration, and both are right, for different kinds of decision. AI moves the last responsible moment in two directions at once. The unit of methodology is no longer the project. It is the decision."
 summary: "AI didn't settle the argument between planning and iterating. It split it in two."
 author: ali

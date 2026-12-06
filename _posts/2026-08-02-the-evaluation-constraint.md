@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "The Evaluation Constraint"
+title: "The Evaluation Constraint: Engineering Capacity as a Search Problem"
 excerpt: "Two engineering organizations with the same headcount, the same budget and the same stack will diverge enormously over five years, and the divergence is not talent or effort. It is which allocation of capacity they found. Superior allocations exist, they are rare, and finding one is a search problem — which means the arm of that search AI just made cheap is not the arm that was ever binding."
 summary: "Allocating engineering capacity is not a decision problem. It is a search problem — and AI made only one half of that search cheaper."
 author: ali
@@ -209,7 +209,7 @@ AI is an extraordinarily powerful generation engine. It lowers the cost of produ
 
 AI simultaneously degrades evaluation capacity, and that half is invisible in every metric currently in use.
 
-The mechanism is the one I set out in [The Cognitive Load Ceiling](https://aathawerani.github.io/systems/scale/2026/03/23/cognitive-load-ceiling/): AI generates code faster than teams build understanding of it. Understanding was already the binding constraint on how large and complex a system a given team could hold. AI did not lift that ceiling — it compressed the timeline on which organizations reach it. With AI-authored code now accounting for somewhere between a third and two-thirds of what many teams commit, every system built substantially by generation rather than by authorship carries an evaluation cost that has been deferred rather than paid. And evaluation capacity is precisely what the organization needs in order to judge its *next* allocation.
+The mechanism is the one I set out in [The Cognitive Load Ceiling](/systems/scale/2026/03/23/cognitive-load-ceiling/): AI generates code faster than teams build understanding of it. Understanding was already the binding constraint on how large and complex a system a given team could hold. AI did not lift that ceiling — it compressed the timeline on which organizations reach it. With AI-authored code now accounting for somewhere between a third and two-thirds of what many teams commit, every system built substantially by generation rather than by authorship carries an evaluation cost that has been deferred rather than paid. And evaluation capacity is precisely what the organization needs in order to judge its *next* allocation.
 
 The industry data carries this signature once you know to look. DORA's research finds that AI amplifies whatever organizational discipline already existed rather than substituting for it — exactly what a technology that multiplies generation while leaving evaluation untouched would do [[8]](#ref-8). Teams with high evaluation capacity get more good candidates; teams without it simply get more candidates. The same work finds throughput and instability rising together in the same organizations, which is what a search process generating faster than it can judge looks like from the outside. And the persistent finding that a meaningful minority of developers do not trust AI output while shipping large volumes of it is not conservatism — it is a workforce accurately reporting that its evaluation capacity has not kept pace.
 
@@ -227,7 +227,7 @@ Stated in terms of the thing that actually matters: an organization generating f
 
 That is too blunt as stated, and the qualification matters more than the headline. AI is not uniformly weak at evaluation — it is weak at a specific kind, and the boundary is worth drawing, because much of the current enthusiasm for feeding operational data to a model and asking what to do next sits on the wrong side of it.
 
-[Why Architecture Is Shifting From Diagrams to Guardrails](https://aathawerani.github.io/systems/architecture/scale/2026/05/09/rewrite-preconditions/) described this loop working at the architecture layer — build something small, instrument it, let production failures feed back into tests and constraints — and named its limit: the loop can be made more reliable but not fully reliable, and the boundary is the depth of human understanding of the domain the system represents.
+[Why Architecture Is Shifting From Diagrams to Guardrails](/systems/architecture/scale/2026/05/09/rewrite-preconditions/) described this loop working at the architecture layer — build something small, instrument it, let production failures feed back into tests and constraints — and named its limit: the loop can be made more reliable but not fully reliable, and the boundary is the depth of human understanding of the domain the system represents.
 
 That boundary generalises. Call the two sides **closed-loop** and **open-loop** decisions.
 
@@ -358,4 +358,3 @@ Superior allocation was never a better quarter. It is a larger stock of future c
 
 ---
 
-*This post continues a series on the mechanics of technology leadership. Related pieces: [The Cognitive Load Ceiling](https://aathawerani.github.io/systems/scale/2026/03/23/cognitive-load-ceiling/), [Why Architecture Is Shifting From Diagrams to Guardrails](https://aathawerani.github.io/systems/architecture/scale/2026/05/09/rewrite-preconditions/), [The CTO Decision Stack](https://aathawerani.github.io/systems/culture/2026/06/07/cto-decision-stack/).*

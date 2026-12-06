@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "From Project to Product to Company — What the Transition Actually Requires"
+title: "From Final Year Project to Startup: What the Transition Actually Requires"
 excerpt: "Most final year projects successfully prove something can be built. The harder questions — will someone use this repeatedly, and can it survive when conditions change — are what the next step requires. This post maps the transition from project to product to company: what it takes to find the hidden need, build the feedback loop, understand the landscape, and bring something real to the world."
-
+summary: "A final year project proves something can be built. A product needs repeat users, and a company has to survive change."
 author: ali
 date: '2026-05-16 00:00:00'
 category: ['systems', 'culture', 'scale']

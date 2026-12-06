@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Who Can Say Yes"
+title: "Who Can Say Yes: Validation as the Bottleneck When Building Is Cheap"
 excerpt: "Once AI makes building cheap, the constraint on delivery moves from the people who build to the people who can confirm that what was built is right. Contexts differ most in exactly that: where those people sit, how many there are, how close they are to the work, and how much authority they carry. I call that shape the validation topology. Startups, software houses, greenfield and brownfield work, projects and products, novel ideas and crowded markets each have a different one, and each fails differently when AI outruns it. Agile's ceremonies assume a validator who is close, available and authoritative. Where that assumption fails, the sprint review looks like validation without being it."
 summary: "When building is cheap, the question is no longer who can build it. It is who can confirm it."
 author: ali

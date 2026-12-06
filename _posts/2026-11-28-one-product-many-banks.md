@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "One Product, Many Banks"
+title: "One Product, Many Banks: Spec-Driven Development at Scale"
 excerpt: "Spec-driven development tells us to write the specification first. It says much less about what happens when a product has hundreds of specifications, a dozen customers and several years of production behind it. This post looks at that problem through ideas that already exist: the specification models of Spec Kit, Kiro, OpenSpec and Tessl; product line engineering's split between the platform and the products derived from it; inconsistency management and the feature interaction problem; the conflict rules lawyers have used for centuries; and the feedback loop from production that DevOps made familiar. The product lives at the root. Banks are branches. Priority decides what gets built first. It does not decide which rule wins."
-summary: "A hundred specifications are not one specification."
+summary: "Spec-driven development says write the spec first. What happens when one product has hundreds of specs and a dozen bank customers?"
 author: ali
 date: '2026-11-28 00:00:00'
 category: ['systems','culture','scale']

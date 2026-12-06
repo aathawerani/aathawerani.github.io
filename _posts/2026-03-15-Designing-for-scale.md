@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Designing for Scale Before Scaling: A Practical Reading of Conway's Law"
+summary: "Using Conway's Law to align team structure, branching and release governance before growth makes them expensive to change."
 date: 2026-03-15
 categories:
   - systems
@@ -21,7 +22,7 @@ Conway wrote that sentence nearly sixty years ago, and engineering teams are sti
 
 Conway's Law is not a philosophical observation you cite in a tech talk and then ignore. It is a diagnostic instrument. It will tell you, with brutal accuracy, exactly where your organization is lying to itself.
 
-In a [previous post on Practical Git Branching for FinTech](https://aathawerani.github.io/systems/culture/scale/2026/01/02/practical-git-branching-fintech/#/), I laid out a concrete branching model for multi-customer financial systems — how release branches protect delivery stability, how customer isolation preserves contractual commitments, and how the structure of your Git workflow must reflect the realities of on-prem deployments, schema evolution, and regulatory versioning.
+In a [previous post on Practical Git Branching for FinTech](/systems/culture/scale/2026/01/02/practical-git-branching-fintech/#/), I laid out a concrete branching model for multi-customer financial systems — how release branches protect delivery stability, how customer isolation preserves contractual commitments, and how the structure of your Git workflow must reflect the realities of on-prem deployments, schema evolution, and regulatory versioning.
 
 That post answered the question: *what does a sound delivery structure look like?*
 
