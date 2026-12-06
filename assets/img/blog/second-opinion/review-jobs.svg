@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="100%" viewBox="0 0 760 400" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" role="img" aria-label="Five jobs code review does and how well AI review covers each: finding defects and enforcing norms well, spreading knowledge indirectly, checking intent weakly, and taking responsibility not at all">
+  <rect x="0" y="0" width="760" height="400" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2937">What code review does, and what AI review covers</text>
+
+  <text x="40" y="62" font-size="11" font-weight="600" fill="#6b7280">JOB</text>
+  <text x="300" y="62" font-size="11" font-weight="600" fill="#6b7280">WHAT IT NEEDS</text>
+  <text x="590" y="62" font-size="11" font-weight="600" fill="#6b7280">AI REVIEW</text>
+  <line x1="30" y1="70" x2="730" y2="70" stroke="#e5e7eb"/>
+
+  <!-- row 1 -->
+  <text x="40" y="96" font-size="13" font-weight="600" fill="#1f2937">Find defects</text>
+  <text x="40" y="112" font-size="10" fill="#6b7280">what developers say review is for</text>
+  <text x="300" y="102" font-size="11" fill="#374151">the diff and the code around it</text>
+  <rect x="590" y="88" width="130" height="22" rx="11" fill="#dcfce7"/>
+  <text x="655" y="103" text-anchor="middle" font-size="11" font-weight="600" fill="#15803d">good, improving</text>
+  <line x1="30" y1="126" x2="730" y2="126" stroke="#f3f4f6"/>
+
+  <!-- row 2 -->
+  <text x="40" y="152" font-size="13" font-weight="600" fill="#1f2937">Enforce norms</text>
+  <text x="40" y="168" font-size="10" fill="#6b7280">readability, consistency, standards</text>
+  <text x="300" y="158" font-size="11" fill="#374151">written rules and conventions</text>
+  <rect x="590" y="144" width="130" height="22" rx="11" fill="#dcfce7"/>
+  <text x="655" y="159" text-anchor="middle" font-size="11" font-weight="600" fill="#15803d">good</text>
+  <line x1="30" y1="182" x2="730" y2="182" stroke="#f3f4f6"/>
+
+  <!-- row 3 -->
+  <text x="40" y="208" font-size="13" font-weight="600" fill="#1f2937">Spread knowledge</text>
+  <text x="40" y="224" font-size="10" fill="#6b7280">a second person now knows the change</text>
+  <text x="300" y="214" font-size="11" fill="#374151">a person who reads it</text>
+  <rect x="590" y="200" width="130" height="22" rx="11" fill="#fef3c7"/>
+  <text x="655" y="215" text-anchor="middle" font-size="11" font-weight="600" fill="#92400e">only indirectly</text>
+  <line x1="30" y1="238" x2="730" y2="238" stroke="#f3f4f6"/>
+
+  <!-- row 4 -->
+  <text x="40" y="264" font-size="13" font-weight="600" fill="#1f2937">Check intent</text>
+  <text x="40" y="280" font-size="10" fill="#6b7280">does this preserve what was agreed?</text>
+  <text x="300" y="264" font-size="11" fill="#374151">why the code is the way it is,</text>
+  <text x="300" y="279" font-size="11" fill="#374151">which is rarely in the diff</text>
+  <rect x="590" y="256" width="130" height="22" rx="11" fill="#fee2e2"/>
+  <text x="655" y="271" text-anchor="middle" font-size="11" font-weight="600" fill="#b91c1c">weak</text>
+  <line x1="30" y1="294" x2="730" y2="294" stroke="#f3f4f6"/>
+
+  <!-- row 5 -->
+  <text x="40" y="320" font-size="13" font-weight="600" fill="#1f2937">Take responsibility</text>
+  <text x="40" y="336" font-size="10" fill="#6b7280">someone can answer for it later</text>
+  <text x="300" y="326" font-size="11" fill="#374151">a named person</text>
+  <rect x="590" y="312" width="130" height="22" rx="11" fill="#f3f4f6" stroke="#9ca3af" stroke-dasharray="4 3"/>
+  <text x="655" y="327" text-anchor="middle" font-size="11" font-weight="600" fill="#4b5563">not at all</text>
+
+  <line x1="30" y1="352" x2="730" y2="352" stroke="#e5e7eb"/>
+  <text x="380" y="378" text-anchor="middle" font-size="12" fill="#4b5563">The jobs AI review does well are the ones review was expected to do. The others, review did quietly.</text>
+</svg>

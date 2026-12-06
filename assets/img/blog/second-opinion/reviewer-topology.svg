@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 760 354" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Knowing is not deciding: four reviewers through validation topology. AI reviewer: knows code in general, not local intent; authority to decide, none; close to the work, in the pull request; available, always; covers every change. Peer engineer: knows the code and some history; authority, shares responsibility; close, on the team; available, limited by load; covers what they have time for. Decision owner: knows why the rule exists; authority, can say yes; close, varies; available, scarce; covers their own decisions. Deterministic check: knows only what was written as a rule; authority, enforces but cannot decide; close, in CI; available, always; covers the rules it encodes. AI review has general knowledge, availability and coverage; it lacks local context and authority." font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect x="0" y="0" width="760" height="354" fill="#ffffff"/>
+  <text x="380" y="28" font-size="16" font-weight="600" text-anchor="middle" fill="#1f2937">Knowing is not deciding</text>
+  <rect x="150" y="44" width="146" height="28" rx="8" fill="#1c3664"/>
+  <text x="223.0" y="63" font-size="12" font-weight="600" text-anchor="middle" fill="#ffffff">AI reviewer</text>
+  <rect x="300" y="44" width="146" height="28" rx="8" fill="#1c3664"/>
+  <text x="373.0" y="63" font-size="12" font-weight="600" text-anchor="middle" fill="#ffffff">Peer engineer</text>
+  <rect x="450" y="44" width="146" height="28" rx="8" fill="#1c3664"/>
+  <text x="523.0" y="63" font-size="12" font-weight="600" text-anchor="middle" fill="#ffffff">Decision owner</text>
+  <rect x="600" y="44" width="146" height="28" rx="8" fill="#1c3664"/>
+  <text x="673.0" y="63" font-size="12" font-weight="600" text-anchor="middle" fill="#ffffff">Deterministic check</text>
+  <rect x="20" y="78" width="124" height="44" rx="8" fill="#f3f4f6"/>
+  <text x="32" y="105" font-size="11.5" font-weight="600" fill="#1f2937">Knows</text>
+  <rect x="150" y="78" width="146" height="44" rx="8" fill="#fef3c7"/>
+  <text x="160" y="97" font-size="10.5" fill="#1f2937">Code in general,</text>
+  <text x="160" y="111" font-size="10.5" fill="#1f2937">not local intent</text>
+  <rect x="300" y="78" width="146" height="44" rx="8" fill="#dcfce7"/>
+  <text x="310" y="97" font-size="10.5" fill="#1f2937">The code and</text>
+  <text x="310" y="111" font-size="10.5" fill="#1f2937">some history</text>
+  <rect x="450" y="78" width="146" height="44" rx="8" fill="#dcfce7"/>
+  <text x="460" y="97" font-size="10.5" fill="#1f2937">Why the rule</text>
+  <text x="460" y="111" font-size="10.5" fill="#1f2937">exists</text>
+  <rect x="600" y="78" width="146" height="44" rx="8" fill="#fef3c7"/>
+  <text x="610" y="97" font-size="10.5" fill="#1f2937">Only what was</text>
+  <text x="610" y="111" font-size="10.5" fill="#1f2937">written as a rule</text>
+  <rect x="20" y="126" width="124" height="44" rx="8" fill="#f3f4f6"/>
+  <text x="32" y="153" font-size="11.5" font-weight="600" fill="#1f2937">Authority</text>
+  <rect x="150" y="126" width="146" height="44" rx="8" fill="#fee2e2"/>
+  <text x="160" y="153" font-size="10.5" fill="#1f2937">None</text>
+  <rect x="300" y="126" width="146" height="44" rx="8" fill="#fef3c7"/>
+  <text x="310" y="145" font-size="10.5" fill="#1f2937">Shares</text>
+  <text x="310" y="159" font-size="10.5" fill="#1f2937">responsibility</text>
+  <rect x="450" y="126" width="146" height="44" rx="8" fill="#dcfce7"/>
+  <text x="460" y="153" font-size="10.5" fill="#1f2937">Can say yes</text>
+  <rect x="600" y="126" width="146" height="44" rx="8" fill="#fef3c7"/>
+  <text x="610" y="145" font-size="10.5" fill="#1f2937">Enforces, but</text>
+  <text x="610" y="159" font-size="10.5" fill="#1f2937">cannot decide</text>
+  <rect x="20" y="174" width="124" height="44" rx="8" fill="#f3f4f6"/>
+  <text x="32" y="201" font-size="11.5" font-weight="600" fill="#1f2937">Close to the work</text>
+  <rect x="150" y="174" width="146" height="44" rx="8" fill="#dcfce7"/>
+  <text x="160" y="201" font-size="10.5" fill="#1f2937">In the pull request</text>
+  <rect x="300" y="174" width="146" height="44" rx="8" fill="#dcfce7"/>
+  <text x="310" y="201" font-size="10.5" fill="#1f2937">On the team</text>
+  <rect x="450" y="174" width="146" height="44" rx="8" fill="#fef3c7"/>
+  <text x="460" y="201" font-size="10.5" fill="#1f2937">Varies</text>
+  <rect x="600" y="174" width="146" height="44" rx="8" fill="#dcfce7"/>
+  <text x="610" y="201" font-size="10.5" fill="#1f2937">In CI</text>
+  <rect x="20" y="222" width="124" height="44" rx="8" fill="#f3f4f6"/>
+  <text x="32" y="249" font-size="11.5" font-weight="600" fill="#1f2937">Available</text>
+  <rect x="150" y="222" width="146" height="44" rx="8" fill="#dcfce7"/>
+  <text x="160" y="249" font-size="10.5" fill="#1f2937">Always</text>
+  <rect x="300" y="222" width="146" height="44" rx="8" fill="#fef3c7"/>
+  <text x="310" y="249" font-size="10.5" fill="#1f2937">Limited by load</text>
+  <rect x="450" y="222" width="146" height="44" rx="8" fill="#fee2e2"/>
+  <text x="460" y="249" font-size="10.5" fill="#1f2937">Scarce</text>
+  <rect x="600" y="222" width="146" height="44" rx="8" fill="#dcfce7"/>
+  <text x="610" y="249" font-size="10.5" fill="#1f2937">Always</text>
+  <rect x="20" y="270" width="124" height="44" rx="8" fill="#f3f4f6"/>
+  <text x="32" y="297" font-size="11.5" font-weight="600" fill="#1f2937">Covers</text>
+  <rect x="150" y="270" width="146" height="44" rx="8" fill="#dcfce7"/>
+  <text x="160" y="297" font-size="10.5" fill="#1f2937">Every change</text>
+  <rect x="300" y="270" width="146" height="44" rx="8" fill="#fef3c7"/>
+  <text x="310" y="289" font-size="10.5" fill="#1f2937">What they have</text>
+  <text x="310" y="303" font-size="10.5" fill="#1f2937">time for</text>
+  <rect x="450" y="270" width="146" height="44" rx="8" fill="#fef3c7"/>
+  <text x="460" y="289" font-size="10.5" fill="#1f2937">Their own</text>
+  <text x="460" y="303" font-size="10.5" fill="#1f2937">decisions</text>
+  <rect x="600" y="270" width="146" height="44" rx="8" fill="#fef3c7"/>
+  <text x="610" y="289" font-size="10.5" fill="#1f2937">The rules it</text>
+  <text x="610" y="303" font-size="10.5" fill="#1f2937">encodes</text>
+  <text x="380" y="338" font-size="11.5" font-weight="600" text-anchor="middle" fill="#1c3664">AI review has general knowledge, availability and coverage; it lacks local context and authority.</text>
+
+</svg>

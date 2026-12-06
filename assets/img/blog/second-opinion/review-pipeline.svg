@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 760 364" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Start with the tests. 1, before the code: a person approves the specification and the tests derived from it. 2, second opinion: agents write the code, and AI review comments on it. 3, automated validation: tests, static checks, architecture rules and invariants. 4, strength of the tests: mutation testing on changed logic: investigate the survivors. Then, for a regenerable change, the behaviour and tests are approved upstream and the release follows normal controls; for a load-bearing change, a person also reviews and approves the code. Tests from the specification, not from the code; a test written from the code can lock a bug in." font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect x="0" y="0" width="760" height="364" fill="#ffffff"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/></marker></defs>
+  <text x="380" y="28" font-size="16" font-weight="600" text-anchor="middle" fill="#1f2937">Start with the tests</text>
+  <rect x="20" y="46" width="720" height="40" rx="8" fill="#eff6ff"/>
+  <circle cx="44" cy="66" r="12" fill="#1c3664"/>
+  <text x="44" y="70" font-size="11" font-weight="600" text-anchor="middle" fill="#ffffff">1</text>
+  <text x="66" y="71" font-size="11.5" font-weight="600" fill="#1c3664">Before the code</text>
+  <text x="230" y="71" font-size="11" fill="#1f2937">A person approves the specification and the tests derived from it</text>
+  <line x1="380" y1="87" x2="380" y2="97" stroke="#9ca3af" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="20" y="98" width="720" height="40" rx="8" fill="#eff6ff"/>
+  <circle cx="44" cy="118" r="12" fill="#64748b"/>
+  <text x="44" y="122" font-size="11" font-weight="600" text-anchor="middle" fill="#ffffff">2</text>
+  <text x="66" y="123" font-size="11.5" font-weight="600" fill="#64748b">Second opinion</text>
+  <text x="230" y="123" font-size="11" fill="#1f2937">Agents write the code, and AI review comments on it</text>
+  <line x1="380" y1="139" x2="380" y2="149" stroke="#9ca3af" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="20" y="150" width="720" height="40" rx="8" fill="#eff6ff"/>
+  <circle cx="44" cy="170" r="12" fill="#1e3a8a"/>
+  <text x="44" y="174" font-size="11" font-weight="600" text-anchor="middle" fill="#ffffff">3</text>
+  <text x="66" y="175" font-size="11.5" font-weight="600" fill="#1e3a8a">Automated validation</text>
+  <text x="230" y="175" font-size="11" fill="#1f2937">Tests, static checks, architecture rules and invariants</text>
+  <line x1="380" y1="191" x2="380" y2="201" stroke="#9ca3af" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="20" y="202" width="720" height="40" rx="8" fill="#eff6ff"/>
+  <circle cx="44" cy="222" r="12" fill="#1e3a8a"/>
+  <text x="44" y="226" font-size="11" font-weight="600" text-anchor="middle" fill="#ffffff">4</text>
+  <text x="66" y="227" font-size="11.5" font-weight="600" fill="#1e3a8a">Strength of the tests</text>
+  <text x="230" y="227" font-size="11" fill="#1f2937">Mutation testing on changed logic: investigate the survivors</text>
+  <line x1="300" y1="243" x2="190" y2="262" stroke="#9ca3af" stroke-width="1.6" marker-end="url(#ah)"/>
+  <line x1="460" y1="243" x2="570" y2="262" stroke="#9ca3af" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="20" y="264" width="350" height="58" rx="8" fill="#f0fdf4"/>
+  <text x="36" y="287" font-size="12" font-weight="600" fill="#15803d">Regenerable change</text>
+  <text x="36" y="306" font-size="11" fill="#166534">Behaviour and tests approved; normal release controls</text>
+  <rect x="390" y="264" width="350" height="58" rx="8" fill="#fef2f2"/>
+  <text x="406" y="287" font-size="12" font-weight="600" fill="#b91c1c">Load-bearing change</text>
+  <text x="406" y="306" font-size="11" fill="#7f1d1d">A person also reviews and approves the code</text>
+  <text x="380" y="348" font-size="11" text-anchor="middle" fill="#6b7280">Tests from the specification, not from the code; a test written from the code can lock a bug in.</text>
+
+</svg>

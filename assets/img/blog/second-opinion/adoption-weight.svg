@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 760 374" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Adopting AI review, through the six questions. How much rests on it. Spread: every pull request, on every team. Reach: audit evidence, release approvals and compliance claims. Outside dependents: assessors and bank clients who rely on the review record. Reversal path: the tool switches off in a day; habits, staffing and skills do not. How far the context has moved. Validator distance: the reviewer cannot see the intent the author used to hold. Accumulation: every change merged on its strength, at agent speed. My answers, not a score. The tool is regenerable; what builds up around it is load-bearing." font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect x="0" y="0" width="760" height="374" fill="#ffffff"/>
+  <text x="380" y="28" font-size="16" font-weight="600" text-anchor="middle" fill="#1f2937">Adopting AI review, through the six questions</text>
+  <text x="20" y="62" font-size="10" font-weight="600" fill="#6b7280">HOW MUCH RESTS ON IT</text>
+  <rect x="20" y="70" width="720" height="34" rx="8" fill="#eff6ff"/>
+  <text x="34" y="92" font-size="11.5" font-weight="600" fill="#1c3664">Spread</text>
+  <text x="190" y="92" font-size="11" fill="#1f2937">Every pull request, on every team</text>
+  <rect x="20" y="110" width="720" height="34" rx="8" fill="#eff6ff"/>
+  <text x="34" y="132" font-size="11.5" font-weight="600" fill="#1c3664">Reach</text>
+  <text x="190" y="132" font-size="11" fill="#1f2937">Audit evidence, release approvals and compliance claims</text>
+  <rect x="20" y="150" width="720" height="34" rx="8" fill="#eff6ff"/>
+  <text x="34" y="172" font-size="11.5" font-weight="600" fill="#1c3664">Outside dependents</text>
+  <text x="190" y="172" font-size="11" fill="#1f2937">Assessors and bank clients who rely on the review record</text>
+  <rect x="20" y="190" width="720" height="34" rx="8" fill="#fef2f2"/>
+  <text x="34" y="212" font-size="11.5" font-weight="600" fill="#b91c1c">Reversal path</text>
+  <text x="190" y="212" font-size="11" fill="#1f2937">The tool switches off in a day; habits, staffing and skills do not</text>
+  <text x="20" y="248" font-size="10" font-weight="600" fill="#6b7280">HOW FAR THE CONTEXT HAS MOVED</text>
+  <rect x="20" y="256" width="720" height="34" rx="8" fill="#eff6ff"/>
+  <text x="34" y="278" font-size="11.5" font-weight="600" fill="#1c3664">Validator distance</text>
+  <text x="190" y="278" font-size="11" fill="#1f2937">The reviewer cannot see the intent the author used to hold</text>
+  <rect x="20" y="296" width="720" height="34" rx="8" fill="#eff6ff"/>
+  <text x="34" y="318" font-size="11.5" font-weight="600" fill="#1c3664">Accumulation</text>
+  <text x="190" y="318" font-size="11" fill="#1f2937">Every change merged on its strength, at agent speed</text>
+  <text x="380" y="358" font-size="11" text-anchor="middle" fill="#6b7280">My answers, not a score. The tool is regenerable; what builds up around it is load-bearing.</text>
+
+</svg>

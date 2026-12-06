@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="100%" viewBox="0 0 760 330" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" role="img" aria-label="Reasons developers rejected CodeRabbit comments: false positives 43.3 percent, out of scope 10 percent, redundant 4.7 percent, intended design trade-off 23.7 percent, developer preference 18.3 percent">
+  <rect x="0" y="0" width="760" height="330" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2937">Why developers rejected AI review comments</text>
+  <text x="380" y="48" text-anchor="middle" font-size="11" fill="#6b7280">About 17,500 rejected CodeRabbit comments, 239 open-source repositories, over 25 months</text>
+
+  <!-- group brackets -->
+  <text x="237" y="88" text-anchor="middle" font-size="12" font-weight="600" fill="#4b5563">Invalid: 58%</text>
+  <text x="237" y="104" text-anchor="middle" font-size="10" fill="#15803d">falling over 25 months</text>
+  <line x1="40" y1="112" x2="432" y2="112" stroke="#9ca3af"/>
+  <line x1="40" y1="112" x2="40" y2="120" stroke="#9ca3af"/>
+  <line x1="432" y1="112" x2="432" y2="120" stroke="#9ca3af"/>
+
+  <text x="577" y="88" text-anchor="middle" font-size="12" font-weight="600" fill="#b45309">Conflicts with the project's choices: 42%</text>
+  <text x="577" y="104" text-anchor="middle" font-size="10" fill="#b91c1c">rising over 25 months</text>
+  <line x1="437" y1="112" x2="720" y2="112" stroke="#d97706"/>
+  <line x1="437" y1="112" x2="437" y2="120" stroke="#d97706"/>
+  <line x1="720" y1="112" x2="720" y2="120" stroke="#d97706"/>
+
+  <!-- 100% bar: x 40..720 = 680px; 1% = 6.8px -->
+  <rect x="40" y="124" width="294.4" height="44" fill="#9ca3af"/>
+  <rect x="334.4" y="124" width="68" height="44" fill="#cbd5e1"/>
+  <rect x="402.4" y="124" width="32" height="44" fill="#e5e7eb"/>
+  <rect x="434.4" y="124" width="161.2" height="44" fill="#b45309"/>
+  <rect x="595.6" y="124" width="124.4" height="44" fill="#fbbf24"/>
+
+  <text x="187" y="151" text-anchor="middle" font-size="12" font-weight="600" fill="#ffffff">false positive 43.3%</text>
+  <text x="515" y="151" text-anchor="middle" font-size="12" font-weight="600" fill="#ffffff">design trade-off 23.7%</text>
+  <text x="658" y="151" text-anchor="middle" font-size="11" font-weight="600" fill="#78350f">preference 18.3%</text>
+
+  <!-- small segment labels below -->
+  <line x1="368" y1="168" x2="368" y2="186" stroke="#9ca3af"/>
+  <text x="368" y="198" text-anchor="middle" font-size="10" fill="#4b5563">out of scope 10%</text>
+  <line x1="418" y1="168" x2="418" y2="210" stroke="#9ca3af"/>
+  <text x="418" y="222" text-anchor="middle" font-size="10" fill="#4b5563">redundant 4.7%</text>
+
+  <!-- callout -->
+  <rect x="434" y="236" width="286" height="50" rx="6" fill="#fffbeb" stroke="#f59e0b"/>
+  <text x="577" y="256" text-anchor="middle" font-size="11" font-weight="600" fill="#92400e">The reviewer challenged something</text>
+  <text x="577" y="273" text-anchor="middle" font-size="11" font-weight="600" fill="#92400e">the developers had decided on purpose</text>
+  <line x1="515" y1="168" x2="515" y2="236" stroke="#f59e0b" stroke-dasharray="3 3"/>
+
+  <rect x="40" y="236" width="300" height="50" rx="6" fill="#f9fafb" stroke="#d1d5db"/>
+  <text x="190" y="256" text-anchor="middle" font-size="11" fill="#374151">Noise: the part better models</text>
+  <text x="190" y="273" text-anchor="middle" font-size="11" fill="#374151">are steadily reducing</text>
+
+  <text x="380" y="314" text-anchor="middle" font-size="10" fill="#9ca3af">Source: the 2026 CodeRabbit study in the sources. Shares are of all rejected comments.</text>
+</svg>
