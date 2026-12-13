@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 760 300" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="This diagram shows three rings of decision, because autonomy is not independence. Local autonomy, the owning team decides: implementation, internal tests, refactoring, and how agents work inside the area. Shared governance, the affected teams decide together: contracts at joins, shared invariants and security policy. System accountability, a named owner of the whole product decides: product integrity, regulatory commitments, and which decisions count as load-bearing." font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect x="0" y="0" width="760" height="300" fill="#ffffff"/>
+  <text x="380" y="28" font-size="16" font-weight="600" text-anchor="middle" fill="#1f2937">Autonomy is not independence</text>
+  <rect x="20" y="46" width="720" height="236" rx="10" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2"/>
+  <text x="34" y="68" font-size="12.5" font-weight="600" fill="#b91c1c">System accountability</text>
+  <text x="34" y="86" font-size="10.5" fill="#374151">A named owner of the whole product</text>
+  <text x="726" y="68" font-size="10.5" text-anchor="end" fill="#1f2937">Product integrity, regulatory commitments, which decisions are load-bearing</text>
+  <rect x="40" y="112" width="680" height="154" rx="10" fill="#fffbeb" stroke="#b45309" stroke-width="1.2"/>
+  <text x="54" y="134" font-size="12.5" font-weight="600" fill="#b45309">Shared governance</text>
+  <text x="54" y="152" font-size="10.5" fill="#374151">The affected teams decide together</text>
+  <text x="706" y="134" font-size="10.5" text-anchor="end" fill="#1f2937">Contracts at joins, shared invariants, security policy</text>
+  <rect x="60" y="178" width="640" height="72" rx="10" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2"/>
+  <text x="74" y="200" font-size="12.5" font-weight="600" fill="#15803d">Local autonomy</text>
+  <text x="74" y="218" font-size="10.5" fill="#374151">The owning team decides</text>
+  <text x="686" y="200" font-size="10.5" text-anchor="end" fill="#1f2937">Implementation, internal tests, refactoring, agents inside the area</text>
+
+</svg>

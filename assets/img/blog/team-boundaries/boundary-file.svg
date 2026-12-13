@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 760 346" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="This diagram shows one platform file applied to five tools, and three kinds of boundary. A single platform file describes teams, products and customers, and is applied in the same way to the code host, file store, team chat, planning tool and support desk. Enforced: an author&#x27;s approval does not count; an agent&#x27;s approval does not count; agents are limited to allowed paths. Detected: people added by hand to a private channel or project, and settings changed by maintainers, are reported at the next run, never deleted. Trusted: customer code never merges back into the product is a written rule, not a technical block. List every boundary as enforced, detected or trusted." font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect x="0" y="0" width="760" height="346" fill="#ffffff"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/></marker></defs>
+  <text x="380" y="28" font-size="16" font-weight="600" text-anchor="middle" fill="#1f2937">One file, five tools, three kinds of boundary</text>
+  <rect x="20" y="56" width="200" height="250" rx="8" fill="#eff6ff" stroke="#1c3664" stroke-width="1.2"/>
+  <text x="120" y="80" font-size="13" font-weight="600" text-anchor="middle" fill="#1c3664">Platform file</text>
+  <rect x="38" y="96" width="164" height="28" rx="5" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.2"/>
+  <text x="120" y="115" font-size="11" text-anchor="middle" fill="#1f2937">teams</text>
+  <rect x="38" y="134" width="164" height="28" rx="5" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.2"/>
+  <text x="120" y="153" font-size="11" text-anchor="middle" fill="#1f2937">products</text>
+  <rect x="38" y="172" width="164" height="28" rx="5" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.2"/>
+  <text x="120" y="191" font-size="11" text-anchor="middle" fill="#1f2937">customers</text>
+  <rect x="38" y="210" width="164" height="28" rx="5" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.2"/>
+  <text x="120" y="229" font-size="11" text-anchor="middle" fill="#1f2937">who can see</text>
+  <rect x="38" y="248" width="164" height="28" rx="5" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.2"/>
+  <text x="120" y="267" font-size="11" text-anchor="middle" fill="#1f2937">who can sign</text>
+  <line x1="222" y1="181" x2="270" y2="79" stroke="#1e3a8a" stroke-width="1.3" marker-end="url(#ah)"/>
+  <rect x="272" y="60" width="120" height="38" rx="6" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.2"/>
+  <text x="332" y="84" font-size="11.5" font-weight="600" text-anchor="middle" fill="#1f2937">Code host</text>
+  <line x1="222" y1="181" x2="270" y2="129" stroke="#1e3a8a" stroke-width="1.3" marker-end="url(#ah)"/>
+  <rect x="272" y="110" width="120" height="38" rx="6" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.2"/>
+  <text x="332" y="134" font-size="11.5" font-weight="600" text-anchor="middle" fill="#1f2937">File store</text>
+  <line x1="222" y1="181" x2="270" y2="179" stroke="#1e3a8a" stroke-width="1.3" marker-end="url(#ah)"/>
+  <rect x="272" y="160" width="120" height="38" rx="6" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.2"/>
+  <text x="332" y="184" font-size="11.5" font-weight="600" text-anchor="middle" fill="#1f2937">Team chat</text>
+  <line x1="222" y1="181" x2="270" y2="229" stroke="#1e3a8a" stroke-width="1.3" marker-end="url(#ah)"/>
+  <rect x="272" y="210" width="120" height="38" rx="6" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.2"/>
+  <text x="332" y="234" font-size="11.5" font-weight="600" text-anchor="middle" fill="#1f2937">Planning tool</text>
+  <line x1="222" y1="181" x2="270" y2="279" stroke="#1e3a8a" stroke-width="1.3" marker-end="url(#ah)"/>
+  <rect x="272" y="260" width="120" height="38" rx="6" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.2"/>
+  <text x="332" y="284" font-size="11.5" font-weight="600" text-anchor="middle" fill="#1f2937">Support desk</text>
+  <rect x="414" y="56" width="326" height="74" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2"/>
+  <text x="428" y="75" font-size="12" font-weight="600" fill="#15803d">Enforced</text>
+  <text x="428" y="93" font-size="10.5" fill="#1f2937">Author approval does not count</text>
+  <text x="428" y="109" font-size="10.5" fill="#1f2937">Agent approval does not count</text>
+  <text x="428" y="125" font-size="10.5" fill="#1f2937">Agents limited to allowed paths</text>
+  <rect x="414" y="140" width="326" height="74" rx="8" fill="#fffbeb" stroke="#b45309" stroke-width="1.2"/>
+  <text x="428" y="159" font-size="12" font-weight="600" fill="#b45309">Detected</text>
+  <text x="428" y="177" font-size="10.5" fill="#1f2937">Hand-added channel or project members</text>
+  <text x="428" y="193" font-size="10.5" fill="#1f2937">Settings changed by maintainers</text>
+  <text x="428" y="209" font-size="10.5" fill="#1f2937">Reported at next run, never deleted</text>
+  <rect x="414" y="224" width="326" height="58" rx="8" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2"/>
+  <text x="428" y="243" font-size="12" font-weight="600" fill="#b91c1c">Trusted</text>
+  <text x="428" y="261" font-size="10.5" fill="#1f2937">Customer code never merges back</text>
+  <text x="428" y="277" font-size="10.5" fill="#1f2937">into the product: a written rule</text>
+  <text x="380" y="330" font-size="11.5" font-weight="600" text-anchor="middle" fill="#1c3664">List every boundary as enforced, detected or trusted.</text>
+
+</svg>

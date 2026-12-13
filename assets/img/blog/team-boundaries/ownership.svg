@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 760 316" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="This diagram contrasts owning only code with owning a whole area. A component assignment covers only the code. Area ownership covers five things: the specification, what the area does and why; the tests, how anyone will know; the code, what the agents produce; production behaviour, what it actually does; and the next change, what to change and when. In an agent workflow, the code is the cheapest of the five." font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect x="0" y="0" width="760" height="316" fill="#ffffff"/>
+  <text x="380" y="28" font-size="16" font-weight="600" text-anchor="middle" fill="#1f2937">What an owning team owns</text>
+  <text x="150" y="58" font-size="11.5" font-weight="600" text-anchor="middle" fill="#6b7280">Component assignment</text>
+  <text x="500" y="58" font-size="11.5" font-weight="600" text-anchor="middle" fill="#1c3664">Area ownership</text>
+  <rect x="40" y="70" width="220" height="34" rx="8" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.2"/>
+  <text x="150" y="92" font-size="11.5" text-anchor="middle" fill="#9ca3af">Specification</text>
+  <rect x="300" y="70" width="440" height="34" rx="8" fill="#eff6ff"/>
+  <text x="314" y="92" font-size="11.5" font-weight="600" fill="#1c3664">Specification</text>
+  <text x="480" y="92" font-size="11" fill="#1f2937">What the area does and why</text>
+  <rect x="40" y="112" width="220" height="34" rx="8" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.2"/>
+  <text x="150" y="134" font-size="11.5" text-anchor="middle" fill="#9ca3af">Tests</text>
+  <rect x="300" y="112" width="440" height="34" rx="8" fill="#eff6ff"/>
+  <text x="314" y="134" font-size="11.5" font-weight="600" fill="#1c3664">Tests</text>
+  <text x="480" y="134" font-size="11" fill="#1f2937">How anyone will know</text>
+  <rect x="40" y="154" width="220" height="34" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="150" y="176" font-size="11.5" font-weight="600" text-anchor="middle" fill="#1f2937">Code</text>
+  <rect x="300" y="154" width="440" height="34" rx="8" fill="#eff6ff"/>
+  <text x="314" y="176" font-size="11.5" font-weight="600" fill="#1c3664">Code</text>
+  <text x="480" y="176" font-size="11" fill="#1f2937">What the agents produce</text>
+  <rect x="40" y="196" width="220" height="34" rx="8" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.2"/>
+  <text x="150" y="218" font-size="11.5" text-anchor="middle" fill="#9ca3af">Production behaviour</text>
+  <rect x="300" y="196" width="440" height="34" rx="8" fill="#eff6ff"/>
+  <text x="314" y="218" font-size="11.5" font-weight="600" fill="#1c3664">Production behaviour</text>
+  <text x="480" y="218" font-size="11" fill="#1f2937">What it actually does</text>
+  <rect x="40" y="238" width="220" height="34" rx="8" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.2"/>
+  <text x="150" y="260" font-size="11.5" text-anchor="middle" fill="#9ca3af">Next change</text>
+  <rect x="300" y="238" width="440" height="34" rx="8" fill="#eff6ff"/>
+  <text x="314" y="260" font-size="11.5" font-weight="600" fill="#1c3664">Next change</text>
+  <text x="480" y="260" font-size="11" fill="#1f2937">What to change and when</text>
+  <text x="380" y="300" font-size="11.5" font-weight="600" text-anchor="middle" fill="#1c3664">In an agent workflow, the code is the cheapest of the five.</text>
+
+</svg>
