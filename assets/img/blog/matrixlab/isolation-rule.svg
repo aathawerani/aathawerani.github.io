@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" font-family="Helvetica, Arial, sans-serif">
+  <rect width="880" height="430" fill="#ffffff"/>
+  <defs>
+    <marker id="i" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/>
+    </marker>
+  </defs>
+  <text x="440" y="32" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2937">One rule, stated once in the file</text>
+
+  <rect x="330" y="52" width="220" height="44" rx="22" fill="#f3f4f6" stroke="#6b7280"/>
+  <text x="440" y="79" text-anchor="middle" font-size="14" fill="#111827">Is the customer isolated?</text>
+
+  <line x1="380" y1="96" x2="220" y2="136" stroke="#4b5563" stroke-width="1.5" marker-end="url(#i)"/>
+  <line x1="500" y1="96" x2="660" y2="136" stroke="#4b5563" stroke-width="1.5" marker-end="url(#i)"/>
+  <text x="250" y="104" font-size="13" fill="#374151">no (bank-a)</text>
+  <text x="580" y="104" font-size="13" fill="#374151">yes (bank-b)</text>
+
+  <rect x="60" y="138" width="320" height="86" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="220" y="162" text-anchor="middle" font-size="13" fill="#14532d" font-weight="bold">Visible to</text>
+  <text x="220" y="182" text-anchor="middle" font-size="12" fill="#14532d">teams that see every customer (leads, architects,</text>
+  <text x="220" y="198" text-anchor="middle" font-size="12" fill="#14532d">security, release managers)</text>
+  <text x="220" y="214" text-anchor="middle" font-size="12" fill="#14532d">+ the default team (developers)</text>
+
+  <rect x="500" y="138" width="320" height="86" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="660" y="162" text-anchor="middle" font-size="13" fill="#7f1d1d" font-weight="bold">Visible to</text>
+  <text x="660" y="182" text-anchor="middle" font-size="12" fill="#7f1d1d">teams that see every customer</text>
+  <text x="660" y="198" text-anchor="middle" font-size="12" fill="#7f1d1d">+ only the people listed: devi, pam, sue</text>
+  <text x="660" y="214" text-anchor="middle" font-size="12" fill="#7f1d1d">dana, pete, sid: nothing on the tested paths</text>
+
+  <text x="440" y="262" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2937">Applied once per application, by a different mechanism in each</text>
+  <g font-size="12" fill="#1f2937">
+    <rect x="20" y="282" width="160" height="96" rx="6" fill="#f8fafc" stroke="#64748b"/>
+    <text x="100" y="304" text-anchor="middle" font-weight="bold">GitLab</text>
+    <text x="100" y="324" text-anchor="middle">private group,</text>
+    <text x="100" y="340" text-anchor="middle">shared with the</text>
+    <text x="100" y="356" text-anchor="middle">customer's own team</text>
+    <rect x="190" y="282" width="160" height="96" rx="6" fill="#f8fafc" stroke="#64748b"/>
+    <text x="270" y="304" text-anchor="middle" font-weight="bold">Nextcloud</text>
+    <text x="270" y="324" text-anchor="middle">team folder with</text>
+    <text x="270" y="340" text-anchor="middle">every permission denied:</text>
+    <text x="270" y="356" text-anchor="middle">"not found"</text>
+    <rect x="360" y="282" width="160" height="96" rx="6" fill="#f8fafc" stroke="#64748b"/>
+    <text x="440" y="304" text-anchor="middle" font-weight="bold">Mattermost</text>
+    <text x="440" y="324" text-anchor="middle">private channel</text>
+    <text x="440" y="340" text-anchor="middle">cust-bank-b with</text>
+    <text x="440" y="356" text-anchor="middle">managed membership</text>
+    <rect x="530" y="282" width="160" height="96" rx="6" fill="#f8fafc" stroke="#64748b"/>
+    <text x="610" y="304" text-anchor="middle" font-weight="bold">OpenProject</text>
+    <text x="610" y="324" text-anchor="middle">private project,</text>
+    <text x="610" y="340" text-anchor="middle">members by group</text>
+    <text x="610" y="356" text-anchor="middle">and by person</text>
+    <rect x="700" y="282" width="160" height="96" rx="6" fill="#f8fafc" stroke="#64748b"/>
+    <text x="780" y="304" text-anchor="middle" font-weight="bold">Zammad</text>
+    <text x="780" y="324" text-anchor="middle">a queue per customer,</text>
+    <text x="780" y="340" text-anchor="middle">agent access per queue,</text>
+    <text x="780" y="356" text-anchor="middle">routing by trigger</text>
+  </g>
+  <text x="440" y="410" text-anchor="middle" font-size="12" fill="#4b5563">The names are the same everywhere. The mechanisms are not, which is why each one needs its own test.</text>
+</svg>

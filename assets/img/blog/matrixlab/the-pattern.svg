@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" font-family="Helvetica, Arial, sans-serif">
+  <rect width="880" height="360" fill="#ffffff"/>
+  <defs>
+    <marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/>
+    </marker>
+  </defs>
+  <text x="440" y="32" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2937">The same pattern, once per tool</text>
+  <g font-size="12" fill="#111827">
+    <rect x="20" y="70" width="140" height="74" rx="8" fill="#f3f4f6" stroke="#6b7280"/>
+    <text x="90" y="96" text-anchor="middle" font-weight="bold">1. Look</text>
+    <text x="90" y="114" text-anchor="middle">read-only query:</text>
+    <text x="90" y="130" text-anchor="middle">version, roles, API shape</text>
+
+    <rect x="190" y="70" width="140" height="74" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+    <text x="260" y="96" text-anchor="middle" font-weight="bold">2. plan</text>
+    <text x="260" y="114" text-anchor="middle">preview every change,</text>
+    <text x="260" y="130" text-anchor="middle">change nothing</text>
+
+    <rect x="360" y="70" width="140" height="74" rx="8" fill="#fef9c3" stroke="#ca8a04"/>
+    <text x="430" y="96" text-anchor="middle" font-weight="bold">3. A person reads it</text>
+    <text x="430" y="114" text-anchor="middle">on the real environment,</text>
+    <text x="430" y="130" text-anchor="middle">after a database backup</text>
+
+    <rect x="530" y="70" width="140" height="74" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+    <text x="600" y="96" text-anchor="middle" font-weight="bold">4. apply</text>
+    <text x="600" y="114" text-anchor="middle">create and update only;</text>
+    <text x="600" y="130" text-anchor="middle">never delete</text>
+
+    <rect x="700" y="70" width="160" height="74" rx="8" fill="#dcfce7" stroke="#16a34a"/>
+    <text x="780" y="96" text-anchor="middle" font-weight="bold">5. plan again</text>
+    <text x="780" y="114" text-anchor="middle">must report</text>
+    <text x="780" y="130" text-anchor="middle">"0 to change"</text>
+  </g>
+  <g stroke="#4b5563" stroke-width="1.5" marker-end="url(#p)">
+    <line x1="160" y1="107" x2="187" y2="107"/>
+    <line x1="330" y1="107" x2="357" y2="107"/>
+    <line x1="500" y1="107" x2="527" y2="107"/>
+    <line x1="670" y1="107" x2="697" y2="107"/>
+  </g>
+
+  <rect x="530" y="200" width="330" height="70" rx="8" fill="#fef2f2" stroke="#dc2626"/>
+  <text x="695" y="224" text-anchor="middle" font-size="13" font-weight="bold" fill="#7f1d1d">6. Simulate (lab only)</text>
+  <text x="695" y="242" text-anchor="middle" font-size="12" fill="#7f1d1d">sign in as dana, devi, lee, pam, sue…</text>
+  <text x="695" y="258" text-anchor="middle" font-size="12" fill="#7f1d1d">PASS or FAIL for what works and what is refused</text>
+  <line x1="780" y1="144" x2="780" y2="197" stroke="#4b5563" stroke-width="1.5" marker-end="url(#p)"/>
+
+  <rect x="20" y="200" width="420" height="70" rx="8" fill="#fff7ed" stroke="#ea580c"/>
+  <text x="230" y="224" text-anchor="middle" font-size="13" font-weight="bold" fill="#7c2d12">Something added by hand, outside the file?</text>
+  <text x="230" y="242" text-anchor="middle" font-size="12" fill="#7c2d12">It is not removed. The next plan reports it as a WARNING,</text>
+  <text x="230" y="258" text-anchor="middle" font-size="12" fill="#7c2d12">and a person decides: add it to the file, or undo it.</text>
+  <path d="M230,200 C230,170 260,160 260,147" stroke="#ea580c" stroke-width="1.5" fill="none" stroke-dasharray="5 4" marker-end="url(#p)"/>
+
+  <text x="440" y="312" text-anchor="middle" font-size="12" fill="#4b5563">Secrets are generated on the machine and kept in root-only files. The tools keep access tokens, not passwords,</text>
+  <text x="440" y="330" text-anchor="middle" font-size="12" fill="#4b5563">and print nothing secret. Accounts are created only for people listed in the file.</text>
+</svg>

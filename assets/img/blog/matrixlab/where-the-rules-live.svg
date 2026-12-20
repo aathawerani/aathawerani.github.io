@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="880" height="420" fill="#ffffff"/>
+  <!-- Left panel -->
+  <text x="210" y="34" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2937">Where the rules usually live</text>
+  <g font-size="13" fill="#1f2937">
+    <rect x="30" y="60" width="160" height="46" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+    <text x="110" y="80" text-anchor="middle">GitLab settings</text>
+    <text x="110" y="97" text-anchor="middle" font-size="11" fill="#6b7280">set by an admin, 2023</text>
+    <rect x="230" y="60" width="160" height="46" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+    <text x="310" y="80" text-anchor="middle">Nextcloud sharing</text>
+    <text x="310" y="97" text-anchor="middle" font-size="11" fill="#6b7280">set by whoever shared</text>
+    <rect x="30" y="130" width="160" height="46" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+    <text x="110" y="150" text-anchor="middle">Chat channel members</text>
+    <text x="110" y="167" text-anchor="middle" font-size="11" fill="#6b7280">added by hand, by anyone</text>
+    <rect x="230" y="130" width="160" height="46" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+    <text x="310" y="150" text-anchor="middle">Planning tool roles</text>
+    <text x="310" y="167" text-anchor="middle" font-size="11" fill="#6b7280">set per project admin</text>
+    <rect x="30" y="200" width="160" height="46" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+    <text x="110" y="220" text-anchor="middle">Support desk groups</text>
+    <text x="110" y="237" text-anchor="middle" font-size="11" fill="#6b7280">set by the support lead</text>
+    <rect x="230" y="200" width="160" height="46" rx="6" fill="#fff7ed" stroke="#f59e0b" stroke-dasharray="5 4"/>
+    <text x="310" y="220" text-anchor="middle">A wiki page</text>
+    <text x="310" y="237" text-anchor="middle" font-size="11" fill="#6b7280">last edited a year ago</text>
+    <rect x="130" y="270" width="160" height="46" rx="6" fill="#fff7ed" stroke="#f59e0b" stroke-dasharray="5 4"/>
+    <text x="210" y="290" text-anchor="middle">Someone's memory</text>
+    <text x="210" y="307" text-anchor="middle" font-size="11" fill="#6b7280">"ask the lead"</text>
+  </g>
+  <text x="210" y="352" text-anchor="middle" font-size="13" fill="#374151">Who can see customer bank-b?</text>
+  <text x="210" y="372" text-anchor="middle" font-size="13" fill="#374151">Sign in to every tool and ask two people.</text>
+  <text x="210" y="392" text-anchor="middle" font-size="13" fill="#b45309">An agent cannot reconstruct the intent.</text>
+
+  <line x1="440" y1="50" x2="440" y2="400" stroke="#d1d5db" stroke-width="1.5"/>
+
+  <!-- Right panel -->
+  <text x="660" y="34" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2937">Where MatrixLab puts them</text>
+  <rect x="580" y="60" width="160" height="50" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="660" y="82" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e3a8a">platform file</text>
+  <text x="660" y="100" text-anchor="middle" font-size="11" fill="#1e3a8a">one YAML, in Git, reviewed</text>
+  <rect x="560" y="140" width="200" height="40" rx="6" fill="#eef2ff" stroke="#6366f1"/>
+  <text x="660" y="158" text-anchor="middle" font-size="13" fill="#312e81">one structure tool per application</text>
+  <text x="660" y="173" text-anchor="middle" font-size="11" fill="#312e81">plan (preview) / apply</text>
+  <line x1="660" y1="110" x2="660" y2="138" stroke="#4b5563" stroke-width="1.5" marker-end="url(#a)"/>
+  <g font-size="12" fill="#1f2937">
+    <rect x="465" y="220" width="74" height="40" rx="5" fill="#f0fdf4" stroke="#16a34a"/>
+    <text x="502" y="244" text-anchor="middle">GitLab</text>
+    <rect x="549" y="220" width="74" height="40" rx="5" fill="#f0fdf4" stroke="#16a34a"/>
+    <text x="586" y="244" text-anchor="middle">Nextcloud</text>
+    <rect x="633" y="220" width="74" height="40" rx="5" fill="#f0fdf4" stroke="#16a34a"/>
+    <text x="670" y="244" text-anchor="middle">Mattermost</text>
+    <rect x="717" y="220" width="74" height="40" rx="5" fill="#f0fdf4" stroke="#16a34a"/>
+    <text x="754" y="244" text-anchor="middle">OpenProject</text>
+    <rect x="801" y="220" width="64" height="40" rx="5" fill="#f0fdf4" stroke="#16a34a"/>
+    <text x="833" y="244" text-anchor="middle">Zammad</text>
+  </g>
+  <g stroke="#4b5563" stroke-width="1.3" marker-end="url(#a)">
+    <line x1="620" y1="180" x2="505" y2="218"/>
+    <line x1="640" y1="180" x2="588" y2="218"/>
+    <line x1="665" y1="180" x2="670" y2="218"/>
+    <line x1="685" y1="180" x2="752" y2="218"/>
+    <line x1="705" y1="180" x2="830" y2="218"/>
+  </g>
+  <rect x="490" y="290" width="340" height="40" rx="6" fill="#fef2f2" stroke="#dc2626"/>
+  <text x="660" y="308" text-anchor="middle" font-size="12" fill="#7f1d1d">simulation: sign in as each invented person,</text>
+  <text x="660" y="323" text-anchor="middle" font-size="12" fill="#7f1d1d">check what must work and what must be refused</text>
+  <text x="660" y="362" text-anchor="middle" font-size="13" fill="#374151">Who can see customer bank-b?</text>
+  <text x="660" y="382" text-anchor="middle" font-size="13" fill="#374151">Read one file. Then check it is still true.</text>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/>
+    </marker>
+  </defs>
+</svg>
