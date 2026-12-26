@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 470" font-family="Helvetica, Arial, sans-serif">
+  <rect width="880" height="470" fill="#ffffff"/>
+  <defs>
+    <marker id="t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/>
+    </marker>
+  </defs>
+  <text x="440" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2937">Three files, three concerns, one renderer</text>
+
+  <g font-size="12" fill="#422006">
+    <rect x="20" y="60" width="250" height="92" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+    <text x="36" y="82" font-size="13" font-weight="bold">catalog.yml</text>
+    <text x="36" y="102">says what each application is: version,</text>
+    <text x="36" y="118">ports, dependencies, database, exposure</text>
+    <text x="36" y="140" fill="#9a3412" font-style="italic">never says which machine it runs on</text>
+
+    <rect x="20" y="170" width="250" height="92" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+    <text x="36" y="192" font-size="13" font-weight="bold">topology.yml (one per environment)</text>
+    <text x="36" y="212">says which machines exist, their</text>
+    <text x="36" y="228">addresses and sizes, which apps each runs</text>
+    <text x="36" y="250" fill="#9a3412" font-style="italic">never says how to install anything</text>
+
+    <rect x="20" y="280" width="250" height="92" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+    <text x="36" y="302" font-size="13" font-weight="bold">sizing.yml</text>
+    <text x="36" y="322">says what "small" or "large" means</text>
+    <text x="36" y="338">as a machine type in each cloud</text>
+    <text x="36" y="360" fill="#9a3412" font-style="italic">never says anything about applications</text>
+  </g>
+
+  <rect x="320" y="160" width="160" height="112" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="400" y="196" text-anchor="middle" font-size="14" font-weight="bold" fill="#7c2d12">renderer</text>
+  <text x="400" y="218" text-anchor="middle" font-size="12" fill="#7c2d12">validates first,</text>
+  <text x="400" y="234" text-anchor="middle" font-size="12" fill="#7c2d12">then works out</text>
+  <text x="400" y="250" text-anchor="middle" font-size="12" fill="#7c2d12">the consequences</text>
+  <g stroke="#4b5563" stroke-width="1.5" marker-end="url(#t)">
+    <line x1="270" y1="106" x2="318" y2="180"/>
+    <line x1="270" y1="216" x2="318" y2="216"/>
+    <line x1="270" y1="326" x2="318" y2="252"/>
+  </g>
+
+  <g font-size="12" fill="#1f2937">
+    <rect x="540" y="50" width="320" height="56" rx="6" fill="#f0fdf4" stroke="#16a34a"/>
+    <text x="556" y="72" font-weight="bold">tofu-input.json</text>
+    <text x="556" y="92">machines and firewall flows, for OpenTofu</text>
+    <rect x="540" y="116" width="320" height="56" rx="6" fill="#f0fdf4" stroke="#16a34a"/>
+    <text x="556" y="138" font-weight="bold">inventory.yml</text>
+    <text x="556" y="158">a group per machine and per app, for Ansible</text>
+    <rect x="540" y="182" width="320" height="56" rx="6" fill="#f0fdf4" stroke="#16a34a"/>
+    <text x="556" y="204" font-weight="bold">host_vars/</text>
+    <text x="556" y="224">endpoints, listen addresses, database rules</text>
+    <rect x="540" y="248" width="320" height="56" rx="6" fill="#eff6ff" stroke="#2563eb"/>
+    <text x="556" y="270" font-weight="bold">connectivity.md</text>
+    <text x="556" y="290">firewall flows, for a person to review</text>
+    <rect x="540" y="314" width="320" height="56" rx="6" fill="#eff6ff" stroke="#2563eb"/>
+    <text x="556" y="336" font-weight="bold">placement.md</text>
+    <text x="556" y="356">what runs where, install order, warnings</text>
+  </g>
+  <g stroke="#4b5563" stroke-width="1.3" marker-end="url(#t)">
+    <line x1="480" y1="190" x2="538" y2="80"/>
+    <line x1="480" y1="202" x2="538" y2="144"/>
+    <line x1="480" y1="216" x2="538" y2="210"/>
+    <line x1="480" y1="230" x2="538" y2="276"/>
+    <line x1="480" y1="244" x2="538" y2="342"/>
+  </g>
+  <text x="700" y="392" text-anchor="middle" font-size="11" fill="#15803d">green: read by tools</text>
+  <text x="700" y="408" text-anchor="middle" font-size="11" fill="#1d4ed8">blue: read by people</text>
+
+  <rect x="20" y="420" width="840" height="34" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="440" y="442" text-anchor="middle" font-size="12" fill="#334155">Generated each time, never edited by hand, never committed. Nothing remote is touched: rendering only writes files.</text>
+</svg>

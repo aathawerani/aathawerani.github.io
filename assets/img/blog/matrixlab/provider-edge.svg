@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="880" height="400" fill="#ffffff"/>
+  <defs>
+    <marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/>
+    </marker>
+  </defs>
+  <text x="440" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2937">A shared core, and a thin edge for each cloud</text>
+
+  <rect x="250" y="52" width="380" height="104" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="440" y="76" text-anchor="middle" font-size="14" font-weight="bold" fill="#7c2d12">shared by every cloud</text>
+  <text x="440" y="98" text-anchor="middle" font-size="12" fill="#7c2d12">topology, catalogue, renderer, Ansible roles,</text>
+  <text x="440" y="114" text-anchor="middle" font-size="12" fill="#7c2d12">and one provider-free OpenTofu module that reads the rendered spec.</text>
+  <text x="440" y="136" text-anchor="middle" font-size="12" fill="#7c2d12" font-style="italic">It refuses a spec for another cloud, or one marked as built by hand.</text>
+
+  <g stroke="#4b5563" stroke-width="1.5" marker-end="url(#p)">
+    <line x1="330" y1="156" x2="150" y2="198"/>
+    <line x1="440" y1="156" x2="440" y2="198"/>
+    <line x1="550" y1="156" x2="730" y2="198"/>
+  </g>
+
+  <g font-size="12" fill="#1f2937">
+    <rect x="20" y="200" width="260" height="140" rx="8" fill="#f0fdf4" stroke="#16a34a"/>
+    <text x="150" y="224" text-anchor="middle" font-weight="bold" font-size="13">GCP</text>
+    <text x="36" y="250">firewall selector: network tags</text>
+    <text x="36" y="272">firewall: source tag → target tag</text>
+    <text x="36" y="294">sizes: e2 machine types</text>
+
+    <rect x="310" y="200" width="260" height="140" rx="8" fill="#f0fdf4" stroke="#16a34a"/>
+    <text x="440" y="224" text-anchor="middle" font-weight="bold" font-size="13">AWS</text>
+    <text x="326" y="250">firewall selector: security groups</text>
+    <text x="326" y="272">firewall: group → group</text>
+    <text x="326" y="294">sizes: t3 / m6i instance types</text>
+
+    <rect x="600" y="200" width="260" height="140" rx="8" fill="#f0fdf4" stroke="#16a34a"/>
+    <text x="730" y="224" text-anchor="middle" font-weight="bold" font-size="13">Azure</text>
+    <text x="616" y="250">firewall selector: application</text>
+    <text x="616" y="266">security groups</text>
+    <text x="616" y="290">firewall: group → group, plus an</text>
+    <text x="616" y="306">explicit deny, because Azure allows</text>
+    <text x="616" y="322">traffic inside a virtual network by default</text>
+  </g>
+  <text x="440" y="372" text-anchor="middle" font-size="12" fill="#4b5563">Rules select machines through each cloud's own tags or groups, not by listing their private addresses.</text>
+</svg>
